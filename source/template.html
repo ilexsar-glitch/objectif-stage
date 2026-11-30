@@ -609,7 +609,7 @@ function updatePickUI(){
    Aucune donnée personnelle. Le téléphone du jeune ouvre la liste sur le site. */
 function listeUrl(){
   var base=location.origin+location.pathname.replace(/index\.html$/,'');
-  if(!/^https?:/.test(base)) base='https://genuine-twilight-cd3f7a.netlify.app/';
+  if(!/^https?:/.test(base)) base='https://ilexsar-glitch.github.io/objectif-stage/';
   return base+'#liste='+S.picked.join('.')+(S.level?'&niveau='+S.level:'');
 }
 /* Version texte de la liste (non utilisée dans le QR, gardée pour un éventuel export) */

@@ -1,6 +1,6 @@
 // Réseau d'abord : la tablette prend toujours la dernière version quand elle a internet,
 // et utilise la copie enregistrée quand elle est hors ligne.
-const CACHE='objectif-stage-v11';
+const CACHE='objectif-stage-v12';
 const FILES=['./','./structures.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 // Netlify redirige /index.html vers / : une réponse « redirigée » ne doit jamais être resservie telle quelle.
 function propre(r){ return (r && r.redirected) ? r.blob().then(b=>new Response(b,{status:200,headers:r.headers})) : r; }
