@@ -124,9 +124,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : enseigne (aussi listée « Pharmacie St Hélène »). Source : https://www.pharmanity.com/pharmacies/saint-andre-lez-lille-v59527",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pharmanity.com/pharmacies/saint-andre-lez-lille-v59527",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-008",
@@ -142,9 +142,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pharmanity.com/pharmacie/pharmacie-du-belvedere-saint-andre-lez-lille-ph7870",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pharmanity.com/pharmacie/pharmacie-du-belvedere-saint-andre-lez-lille-ph7870",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-009",
@@ -169,7 +169,7 @@
    "nom": "Pharmacie Dessailliez",
    "secteur": "sante",
    "type": "entreprise",
-   "adresse": "",
+   "adresse": "126 avenue du Maréchal de Lattre de Tassigny, 59350",
    "commune": "Saint-André-lez-Lille",
    "activite": "Pharmacie",
    "description": "",
@@ -178,9 +178,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : adresse en conflit (78 rue de Lambersart ou 126 avenue du Maréchal de Lattre de Tassigny). Source : https://www.pagesjaunes.fr/pros/03530864",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/03530864",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-011",
@@ -196,9 +196,9 @@
    "email": "",
    "site": "laboratoires.biogroup.fr",
    "visible": true,
-   "notes": "À vérifier : téléphone (adresse vérifiée). Source : https://laboratoires.biogroup.fr/nord/lambersart/153-rue-du-bourg",
+   "notes": "À vérifier : téléphone. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://laboratoires.biogroup.fr/nord/lambersart/153-rue-du-bourg",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-012",
@@ -250,9 +250,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.annuaire-audition.com/centres-audioprothese-59110-la-madeleine.html",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.annuaire-audition.com/centres-audioprothese-59110-la-madeleine.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-015",
@@ -268,9 +268,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/62307829",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/62307829",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-016",
@@ -286,27 +286,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/62307829",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.pagesjaunes.fr/pros/62307829",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
-  },
-  {
-   "id": "lot1-017",
-   "nom": "Pharmacie Saint Vital",
-   "secteur": "sante",
-   "type": "entreprise",
-   "adresse": "1 place de la Boucherie, 59110",
-   "commune": "La Madeleine",
-   "activite": "Pharmacie",
-   "description": "",
-   "contact": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pharmanity.com/pharmacie/pharmacie-du-belvedere-saint-andre-lez-lille-ph7870",
-   "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-018",
@@ -340,9 +322,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pharmanity.com/pharmacie/pharmacie-ho-saint-andre-saint-andre-lez-lille-ph7869",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pharmanity.com/pharmacie/pharmacie-ho-saint-andre-saint-andre-lez-lille-ph7869",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-020",
@@ -358,9 +340,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pharmanity.com/pharmacie/pharmacie-ho-saint-andre-saint-andre-lez-lille-ph7869",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pharmanity.com/pharmacie/pharmacie-ho-saint-andre-saint-andre-lez-lille-ph7869",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-021",
@@ -484,9 +466,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : adresse en conflit (2 place du Général de Gaulle ou 34 rue Vauban), type de structure, téléphone. Source : https://allocreche.fr/59/saint-andre-lez-lille/",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://allocreche.fr/59/saint-andre-lez-lille/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-028",
@@ -520,27 +502,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : téléphone. Source : https://lescreches.fr/saint-andre-lez-lille-59350/",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://lescreches.fr/saint-andre-lez-lille-59350/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
-  },
-  {
-   "id": "lot1-030",
-   "nom": "Les Patios d'or",
-   "secteur": "enfance",
-   "type": "",
-   "adresse": "3 rue Lavoisier, 59350",
-   "commune": "Saint-André-lez-Lille",
-   "activite": "Résidence seniors",
-   "description": "",
-   "contact": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": true,
-   "notes": "Vérifié (lot 1). Vérifié pour l'adresse uniquement. À vérifier : type de structure. Source : https://www.villesaintandre.fr/25649-les-logements-pour-seniors.htm",
-   "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-031",
@@ -574,27 +538,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : type de structure, téléphone. Source : https://allocreche.fr/59/saint-andre-lez-lille/",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://allocreche.fr/59/saint-andre-lez-lille/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
-  },
-  {
-   "id": "lot1-033",
-   "nom": "123 Soleil",
-   "secteur": "enfance",
-   "type": "entreprise",
-   "adresse": "1 rue des Promenades, bâtiment Le Tertial, 59110",
-   "commune": "La Madeleine",
-   "activite": "Crèche",
-   "description": "",
-   "contact": "",
-   "tel": "03 20 06 98 03",
-   "email": "",
-   "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
-   "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-034",
@@ -628,9 +574,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/12002675",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.pagesjaunes.fr/pros/12002675",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-036",
@@ -646,16 +592,16 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/centre-social",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/centre-social",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-037",
    "nom": "Les Marmottes",
    "secteur": "enfance",
-   "type": "",
-   "adresse": "Rue des Gantois, 59110",
+   "type": "association",
+   "adresse": "1 rue des Gantois, 59110",
    "commune": "La Madeleine",
    "activite": "Crèche",
    "description": "",
@@ -664,9 +610,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : numéro de rue, type de structure. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse, gérée par l'association La Volière. téléphone issu d'un annuaire. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-038",
@@ -681,16 +627,16 @@
    "tel": "",
    "email": "",
    "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
+   "visible": false,
+   "notes": "Masquée. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : 105 avenue de la République fermé ; le groupe a un autre établissement 4 avenue Pierre Mauroy, à confirmer. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-039",
    "nom": "Les Zébulons",
    "secteur": "enfance",
-   "type": "",
+   "type": "association",
    "adresse": "30 rue Fontaine, 59110",
    "commune": "La Madeleine",
    "activite": "Crèche",
@@ -700,9 +646,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : type de structure. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
+   "notes": "À vérifier : nom de la crèche. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse, adresse du siège actif de l'association La Volière, nom de la crèche à confirmer. téléphone issu d'un annuaire. Source : https://demarchesadministratives.fr/creches-et-garderies/la-madeleine-59110",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-040",
@@ -718,9 +664,9 @@
    "email": "",
    "site": "ville-lamadeleine.fr",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://service-social.com/la-madeleine/",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://service-social.com/la-madeleine/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-041",
@@ -736,9 +682,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/centre-social",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse, enseigne au registre : UTPAS La Madeleine. téléphone issu d'un annuaire. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/centre-social",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-042",
@@ -754,9 +700,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/centre-social",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/centre-social",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-043",
@@ -814,10 +760,10 @@
   },
   {
    "id": "lot1-046",
-   "nom": "AGCE Dumoulin Prevost Architecture",
+   "nom": "Agence Dumoulin Prevost Architecture",
    "secteur": "batiment",
    "type": "entreprise",
-   "adresse": "Chemin de Messines, 59350",
+   "adresse": "6 chemin de Messines, 59350",
    "commune": "Saint-André-lez-Lille",
    "activite": "Cabinet d'architecture",
    "description": "",
@@ -826,9 +772,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : numéro de rue (6 ou 8). Source : https://www.pagesjaunes.fr/pros/57174762",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/57174762",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-047",
@@ -844,16 +790,16 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.artisans-de-confiance.fr/artisans/saint-andre-lez-lille-59350",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.artisans-de-confiance.fr/artisans/saint-andre-lez-lille-59350",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-048",
    "nom": "Batoit",
    "secteur": "batiment",
    "type": "entreprise",
-   "adresse": "",
+   "adresse": "83 rue Vauban, 59350",
    "commune": "Saint-André-lez-Lille",
    "activite": "Bâtiment tous corps d'état",
    "description": "",
@@ -862,9 +808,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : adresse (83 rue Vauban à Saint-André, ou Marquette selon une autre source), activité en cours. Source : https://www.pagesjaunes.fr/annuaire/saint-andre-lez-lille-59/entreprise-batiment",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/annuaire/saint-andre-lez-lille-59/entreprise-batiment",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-049",
@@ -880,9 +826,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/00400146",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/00400146",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-050",
@@ -898,9 +844,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.cylex-locale.fr/entreprises/agence-31-architecte-13604650.html",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.cylex-locale.fr/entreprises/agence-31-architecte-13604650.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-051",
@@ -916,9 +862,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.artisans-de-confiance.fr/artisans/saint-andre-lez-lille-59350",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.artisans-de-confiance.fr/artisans/saint-andre-lez-lille-59350",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-052",
@@ -951,10 +897,10 @@
    "tel": "03 66 72 41 44",
    "email": "",
    "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.cylex-locale.fr/entreprises/agence-31-architecte-13604650.html",
+   "visible": false,
+   "notes": "Masquée. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : établissement du 25 rue Émile Vandame fermé (TAG Atelier d'architecture). Source : https://www.cylex-locale.fr/entreprises/agence-31-architecte-13604650.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-054",
@@ -970,9 +916,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://architecte-batiment.fr/entreprises/agence-ad-architecture.html",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://architecte-batiment.fr/entreprises/agence-ad-architecture.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-055",
@@ -987,10 +933,10 @@
    "tel": "03 20 92 29 85",
    "email": "",
    "site": "",
-   "visible": true,
-   "notes": "À vérifier : source ancienne, activité incertaine. Source : https://www.misterwhat.fr/company/2201970-archi-cube-lambersart",
+   "visible": false,
+   "notes": "Masquée. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : établissement du 222 avenue de l'Hippodrome fermé, l'entreprise existe ailleurs. Source : https://www.misterwhat.fr/company/2201970-archi-cube-lambersart",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-056",
@@ -1006,9 +952,9 @@
    "email": "",
    "site": "archidallas.com",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/56990500",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/56990500",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-057",
@@ -1060,27 +1006,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.118000.fr/v_la-madeleine_59/c_plombier",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.118000.fr/v_la-madeleine_59/c_plombier",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
-  },
-  {
-   "id": "lot1-060",
-   "nom": "Avenir Chauffage",
-   "secteur": "batiment",
-   "type": "entreprise",
-   "adresse": "7 rue Roger Salengro, 59110",
-   "commune": "La Madeleine",
-   "activite": "Chauffage",
-   "description": "",
-   "contact": "",
-   "tel": "03 28 07 91 35",
-   "email": "",
-   "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.allo-reparateurs.fr/La-Madeleine-59110/plombier/",
-   "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-061",
@@ -1132,9 +1060,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.118000.fr/v_la-madeleine_59/c_plombier",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.118000.fr/v_la-madeleine_59/c_plombier",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-064",
@@ -1150,9 +1078,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/07490719",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/07490719",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-065",
@@ -1204,9 +1132,9 @@
    "email": "",
    "site": "tao-architectes.com",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/50330552",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.pagesjaunes.fr/pros/50330552",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-068",
@@ -1222,9 +1150,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : activité en cours, téléphone. Source : https://www.annuaire-mairie.fr/entreprise-construction-wambrechies.html",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.annuaire-mairie.fr/entreprise-construction-wambrechies.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-069",
@@ -1258,9 +1186,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : activité en cours, téléphone. Source : https://www.annuaire-mairie.fr/entreprise-construction-wambrechies.html",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.annuaire-mairie.fr/entreprise-construction-wambrechies.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-071",
@@ -1348,9 +1276,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : activité en cours, téléphone. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/am-motors-services",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/am-motors-services",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-076",
@@ -1366,9 +1294,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : activité en cours, téléphone. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/am-motors-services",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/am-motors-services",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-077",
@@ -1384,9 +1312,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : activité en cours, téléphone. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/midas-saint-andre-lez-lille",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/midas-saint-andre-lez-lille",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-078",
@@ -1402,9 +1330,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.pagesjaunes.fr/pros/00396354",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/00396354",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-079",
@@ -1438,9 +1366,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/am-motors-services",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.applivoiture.fr/garages/st-andre-lez-lille-59350/am-motors-services",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-081",
@@ -1456,9 +1384,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.allogarage.fr/garages/details-garage-GARAGE-EUROCARLAND-43576.html",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.allogarage.fr/garages/details-garage-GARAGE-EUROCARLAND-43576.html",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-082",
@@ -1474,9 +1402,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://fr.mappy.com/activite/garage-automobile/59350-saint-andre-lez-lille",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://fr.mappy.com/activite/garage-automobile/59350-saint-andre-lez-lille",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-083",
@@ -1492,27 +1420,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.idgarages.com/fr-fr/garage/saint-andre-lez-lille/GB16567_midas-saint-andre-lez-lille",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse, exploitée par JFZ Auto, numéro de rue non précisé au registre. téléphone issu d'un annuaire. Source : https://www.idgarages.com/fr-fr/garage/saint-andre-lez-lille/GB16567_midas-saint-andre-lez-lille",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
-  },
-  {
-   "id": "lot1-084",
-   "nom": "Atelier Babet",
-   "secteur": "mecanique",
-   "type": "entreprise",
-   "adresse": "368 avenue de Dunkerque, 59130",
-   "commune": "Lambersart",
-   "activite": "Réparation de vélos",
-   "description": "",
-   "contact": "",
-   "tel": "03 20 37 81 53",
-   "email": "",
-   "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://droitauvelo.org/Ou-acheter-ou-faire-reparer-son-velo-dans-le-Nord-et-le-Pas-de-Calais",
-   "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-085",
@@ -1528,9 +1438,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.bottin.fr/fiche-locale/dfahiigbaffgdabihgc--cordonnerie-artisanale-francois-blondelle--lambersart.htm",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.bottin.fr/fiche-locale/dfahiigbaffgdabihgc--cordonnerie-artisanale-francois-blondelle--lambersart.htm",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-086",
@@ -1564,27 +1474,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://droitauvelo.org/Ou-acheter-ou-faire-reparer-son-velo-dans-le-Nord-et-le-Pas-de-Calais",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://droitauvelo.org/Ou-acheter-ou-faire-reparer-son-velo-dans-le-Nord-et-le-Pas-de-Calais",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
-  },
-  {
-   "id": "lot1-088",
-   "nom": "Serrurerie Sans Souci",
-   "secteur": "mecanique",
-   "type": "entreprise",
-   "adresse": "154 rue Auguste Bonte, 59130",
-   "commune": "Lambersart",
-   "activite": "Serrurerie",
-   "description": "",
-   "contact": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Seul un portable est publié, non repris. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/serrurerie-metallerie",
-   "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-089",
@@ -1636,9 +1528,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Seul un portable est publié, non repris. Source : https://www.bottin.fr/fiche-locale/dfahiigbaffgdabihgc--cordonnerie-artisanale-francois-blondelle--lambersart.htm",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.bottin.fr/fiche-locale/dfahiigbaffgdabihgc--cordonnerie-artisanale-francois-blondelle--lambersart.htm",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-092",
@@ -1654,9 +1546,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Seul un portable est publié, non repris. Source : https://droitauvelo.org/Ou-acheter-ou-faire-reparer-son-velo-dans-le-Nord-et-le-Pas-de-Calais",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://droitauvelo.org/Ou-acheter-ou-faire-reparer-son-velo-dans-le-Nord-et-le-Pas-de-Calais",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-093",
@@ -1672,9 +1564,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/serrurerie-metallerie",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://commerces.hautsdefrance.fr/annuaire/ville/la-madeleine-59/serrurerie-metallerie",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-094",
@@ -1690,9 +1582,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.mygarages.fr/59/marquette-lez-lille/b-a-automobiles-294020",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.mygarages.fr/59/marquette-lez-lille/b-a-automobiles-294020",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-095",
@@ -1726,9 +1618,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.mygarages.fr/59/marquette-lez-lille/b-a-automobiles-294020",
+   "notes": "À vérifier : introuvable au registre Sirene sous ce nom (30/11/2026), existence à confirmer par un appel. Source : https://www.mygarages.fr/59/marquette-lez-lille/b-a-automobiles-294020",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-097",
@@ -1743,10 +1635,10 @@
    "tel": "",
    "email": "",
    "site": "",
-   "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.info-garage.org/ville/marquette-lez-lille_59520/",
+   "visible": false,
+   "notes": "Masquée. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : établissement du 169 rue de Menin fermé. Source : https://www.info-garage.org/ville/marquette-lez-lille_59520/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-098",
@@ -1762,9 +1654,9 @@
    "email": "",
    "site": "points.fr",
    "visible": true,
-   "notes": "À vérifier : coordonnées non confirmées par le site de la structure ou une source officielle. Source : https://www.info-garage.org/ville/marquette-lez-lille_59520/",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse, exploitée par K. Automobiles. téléphone issu d'un annuaire. Source : https://www.info-garage.org/ville/marquette-lez-lille_59520/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-099",
@@ -1789,7 +1681,7 @@
    "nom": "Autosur Contrôle Technique Wambrechies Bondues",
    "secteur": "mecanique",
    "type": "entreprise",
-   "adresse": "Rue du Général Leclerc, 59118",
+   "adresse": "94 rue du Général Leclerc, 59118",
    "commune": "Wambrechies",
    "activite": "Contrôle technique automobile",
    "description": "",
@@ -1798,9 +1690,9 @@
    "email": "",
    "site": "",
    "visible": true,
-   "notes": "À vérifier : numéro de rue, téléphone. Source : https://www.pagesjaunes.fr/pros/08434602",
+   "notes": "Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://www.pagesjaunes.fr/pros/08434602",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-101",
@@ -1815,10 +1707,10 @@
    "tel": "03 20 39 72 23",
    "email": "",
    "site": "fjmotors.fr",
-   "visible": true,
-   "notes": "À vérifier : téléphone (adresse vérifiée). Source : https://fjmotors.fr/",
+   "visible": false,
+   "notes": "Masquée. Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : établissement FJ Motors du chemin des Bœufs fermé ; l'adresse est occupée par une autre entreprise. Source : https://fjmotors.fr/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-102",
@@ -1834,9 +1726,9 @@
    "email": "",
    "site": "fjmotors.fr",
    "visible": true,
-   "notes": "À vérifier : téléphone en conflit (03 20 39 77 81 ou 03 20 39 68 71). Adresse vérifiée. Source : https://fjmotors.fr/",
+   "notes": "À vérifier : téléphone en conflit (03 20 39 77 81 ou 03 20 39 68 71). Registre Sirene (recherche-entreprises.api.gouv.fr, 30/11/2026) : en activité à cette adresse ; téléphone issu d'un annuaire. Source : https://fjmotors.fr/",
    "createdAt": "2026-11-30T13:15:00Z",
-   "updatedAt": "2026-11-30T13:15:00Z"
+   "updatedAt": "2026-11-30T14:20:00Z"
   },
   {
    "id": "lot1-103",
@@ -1855,6 +1747,38 @@
    "notes": "Vérifié (lot 1). Source : https://verlinghem.fr/fr/bu/632894/nos-commercants-artisans-entreprises/2",
    "createdAt": "2026-11-30T13:15:00Z",
    "updatedAt": "2026-11-30T13:15:00Z"
+  }
+ ],
+ "retirees": [
+  {
+   "id": "lot1-017",
+   "motif": "Pharmacie Saint Vital (établissement fermé)",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "lot1-033",
+   "motif": "123 Soleil (entreprise cessée)",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "lot1-060",
+   "motif": "Avenir Chauffage (entreprise cessée)",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "lot1-084",
+   "motif": "Atelier Babet (entreprise cessée)",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "lot1-088",
+   "motif": "Serrurerie Sans Souci (adresse = domicile, portable uniquement)",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "lot1-030",
+   "motif": "Les Patios d'or (copropriété de logements, pas un employeur)",
+   "date": "2026-11-30"
   }
  ]
 }
