@@ -1,6 +1,6 @@
 """Construit le site publié (dossier site/) à partir de la source.
 Usage : python3 source/build.py
-- source/template.html + logos  -> site/index.html
+- source/template.html + logos + vendor/qrcode.js (MIT) -> site/index.html
 - data/base-structures.json     -> site/structures.json (version allégée, sans notes ni sources)
 """
 import base64, io, json, os
@@ -21,7 +21,8 @@ def logo(name, fmt):
     return 'data:%s;base64,%s' % (mime, base64.b64encode(buf.getvalue()).decode())
 
 html = open(os.path.join(SRC, 'template.html'), encoding='utf-8').read()
-html = (html.replace('{{LOGO_VILLE}}', logo('ville.png', 'PNG'))
+html = (html.replace('{{QR_LIB}}', open(os.path.join(SRC, 'vendor', 'qrcode.js'), encoding='utf-8').read())
+            .replace('{{LOGO_VILLE}}', logo('ville.png', 'PNG'))
             .replace('{{LOGO_PJ}}', logo('point-jeunes.png', 'PNG'))
             .replace('{{LOGO_IJ}}', logo('label-ij.jpg', 'JPEG')))
 assert '—' not in html, 'Tiret cadratin interdit'
@@ -31,7 +32,8 @@ base = json.load(open(os.path.join(DATA, 'base-structures.json'), encoding='utf-
 keep = ['id', 'nom', 'secteur', 'type', 'activite', 'adresse', 'commune', 'description', 'tel', 'email', 'site', 'visible']
 ids = [s['id'] for s in base]
 assert len(ids) == len(set(ids)), 'Identifiants en double'
-pub = [{k: s.get(k, '') for k in keep} for s in base]
+# Les fiches masquées restent dans la base maître mais ne sont pas publiées
+pub = [{k: s.get(k, '') for k in keep} for s in base if s.get('visible') is not False]
 pub.sort(key=lambda s: s['nom'].lower())
 maj = max((s.get('updatedAt', '') for s in base), default='')[:10]
 json.dump({'miseAJour': maj, 'structures': pub}, open(os.path.join(SITE, 'structures.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

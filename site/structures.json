@@ -170,20 +170,6 @@
    "visible": true
   },
   {
-   "id": "lot1-055",
-   "nom": "Archi-Cube",
-   "secteur": "batiment",
-   "type": "entreprise",
-   "activite": "Cabinet d'architecture",
-   "adresse": "222 avenue de l'Hippodrome, 59130",
-   "commune": "Lambersart",
-   "description": "",
-   "tel": "03 20 92 29 85",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
    "id": "lot2-003",
    "nom": "Au cœur des femmes",
    "secteur": "commerce",
@@ -212,20 +198,6 @@
    "visible": true
   },
   {
-   "id": "lot2-029",
-   "nom": "Au XXème",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Restaurant",
-   "adresse": "135 rue du Général de Gaulle, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "03 20 06 42 19",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
    "id": "lot1-014",
    "nom": "Audika La Madeleine",
    "secteur": "sante",
@@ -252,20 +224,6 @@
    "email": "",
    "site": "",
    "visible": true
-  },
-  {
-   "id": "lot2-054",
-   "nom": "Aux deux amis",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Restaurant",
-   "adresse": "1 avenue Becquart, 59130",
-   "commune": "Lambersart",
-   "description": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot2-030",
@@ -436,48 +394,6 @@
    "visible": true
   },
   {
-   "id": "lot2-055",
-   "nom": "Bistrot 235",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Restaurant",
-   "adresse": "235 avenue de l'Hippodrome, 59130",
-   "commune": "Lambersart",
-   "description": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
-   "id": "lot2-032",
-   "nom": "Bistrot Nova",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Restaurant",
-   "adresse": "231 rue du Général de Gaulle, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "09 81 57 58 30",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
-   "id": "lot2-006",
-   "nom": "Blue Cargo",
-   "secteur": "commerce",
-   "type": "entreprise",
-   "activite": "Boutique de déco et d'objets pour la maison",
-   "adresse": "40 rue du Général de Gaulle, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "03 20 51 41 42",
-   "email": "bluecargo59@orange.fr",
-   "site": "",
-   "visible": false
-  },
-  {
    "id": "lot2-033",
    "nom": "Boucherie de La Madeleine",
    "secteur": "alimentation",
@@ -560,20 +476,6 @@
    "email": "",
    "site": "",
    "visible": true
-  },
-  {
-   "id": "lot2-057",
-   "nom": "Boulangerie Vandromme",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Boulangerie",
-   "adresse": "8 avenue Watteau, 59130",
-   "commune": "Lambersart",
-   "description": "",
-   "tel": "03 20 73 27 17",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot2-068",
@@ -758,20 +660,6 @@
    "visible": true
   },
   {
-   "id": "lot2-083",
-   "nom": "Capilosophie",
-   "secteur": "beaute",
-   "type": "entreprise",
-   "activite": "Salon de coiffure",
-   "adresse": "208 rue du Général de Gaulle, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "03 20 06 63 35",
-   "email": "contact@capilosophie.fr",
-   "site": "",
-   "visible": false
-  },
-  {
    "id": "lot2-007",
    "nom": "Carole Laurent Bazaar",
    "secteur": "commerce",
@@ -798,20 +686,6 @@
    "email": "",
    "site": "",
    "visible": true
-  },
-  {
-   "id": "lot2-009",
-   "nom": "Carrefour Express, rue Saint-Henri",
-   "secteur": "commerce",
-   "type": "entreprise",
-   "activite": "Supérette",
-   "adresse": "36b rue Saint-Henri, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "03 20 74 13 71",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot1-095",
@@ -854,20 +728,6 @@
    "email": "ccas.lamadeleine@gmail.com",
    "site": "ville-lamadeleine.fr",
    "visible": true
-  },
-  {
-   "id": "lot1-101",
-   "nom": "Centre de carrosserie FJ Motors",
-   "secteur": "mecanique",
-   "type": "entreprise",
-   "activite": "Carrosserie",
-   "adresse": "1 chemin des Bœufs, 59118",
-   "commune": "Wambrechies",
-   "description": "",
-   "tel": "03 20 39 72 23",
-   "email": "",
-   "site": "fjmotors.fr",
-   "visible": false
   },
   {
    "id": "lot1-035",
@@ -1346,20 +1206,6 @@
    "visible": true
   },
   {
-   "id": "lot1-097",
-   "nom": "Garage du Lazaro",
-   "secteur": "mecanique",
-   "type": "entreprise",
-   "activite": "Garage automobile",
-   "adresse": "169 rue de Menin, 59520",
-   "commune": "Marquette-lez-Lille",
-   "description": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
    "id": "lot1-080",
    "nom": "Garage du Pré Catelan",
    "secteur": "mecanique",
@@ -1654,20 +1500,6 @@
    "visible": true
   },
   {
-   "id": "lot2-070",
-   "nom": "La Ferme des Templiers",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Salles de réception et traiteur",
-   "adresse": "57 rue de Pérenchies, 59237",
-   "commune": "Verlinghem",
-   "description": "",
-   "tel": "03 20 02 78 47",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
    "id": "lot2-074",
    "nom": "La frite à dorer",
    "secteur": "alimentation",
@@ -1680,20 +1512,6 @@
    "email": "",
    "site": "",
    "visible": true
-  },
-  {
-   "id": "lot2-073",
-   "nom": "La Friterie du Coin",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Friterie, brasserie",
-   "adresse": "70 rue du Général Leclerc, 59118",
-   "commune": "Wambrechies",
-   "description": "",
-   "tel": "03 20 39 78 59",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot2-046",
@@ -1766,34 +1584,6 @@
    "visible": true
   },
   {
-   "id": "lot2-047",
-   "nom": "Le Longchamp",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Brasserie",
-   "adresse": "146 rue du Général de Gaulle, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "03 20 55 49 87",
-   "email": "",
-   "site": "",
-   "visible": false
-  },
-  {
-   "id": "lot2-077",
-   "nom": "Le Meal",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Restaurant bistronomique",
-   "adresse": "10 place de la Distillerie, 59118",
-   "commune": "Wambrechies",
-   "description": "",
-   "tel": "",
-   "email": "",
-   "site": "https://lemeal.fr",
-   "visible": false
-  },
-  {
    "id": "lot2-078",
    "nom": "Le Vent de Bise",
    "secteur": "alimentation",
@@ -1862,20 +1652,6 @@
    "email": "",
    "site": "https://lespetitesmaryses.fr",
    "visible": true
-  },
-  {
-   "id": "lot1-038",
-   "nom": "Les Petits Chaperons Rouges",
-   "secteur": "enfance",
-   "type": "entreprise",
-   "activite": "Crèche",
-   "adresse": "101 avenue de la République, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot1-066",
@@ -2072,20 +1848,6 @@
    "email": "",
    "site": "",
    "visible": true
-  },
-  {
-   "id": "lot2-052",
-   "nom": "OGUL Kebab",
-   "secteur": "alimentation",
-   "type": "entreprise",
-   "activite": "Restauration rapide",
-   "adresse": "253 rue du Général de Gaulle, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "03 20 14 07 72",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot2-016",
@@ -2326,20 +2088,6 @@
    "visible": true
   },
   {
-   "id": "lot2-002",
-   "nom": "Povera Slowdesign",
-   "secteur": "commerce",
-   "type": "entreprise",
-   "activite": "Atelier-boutique de création et de déco",
-   "adresse": "18 rue Roger Salengro, 59110",
-   "commune": "La Madeleine",
-   "description": "",
-   "tel": "",
-   "email": "contact@povera-slowdesign.com",
-   "site": "https://www.povera-slowdesign.com/",
-   "visible": false
-  },
-  {
    "id": "lot1-070",
    "nom": "Ramery Enveloppe",
    "secteur": "batiment",
@@ -2506,20 +2254,6 @@
    "email": "",
    "site": "controle-technique-marquette-lez-lille.securitest.fr",
    "visible": true
-  },
-  {
-   "id": "lot1-053",
-   "nom": "Tag Architectes",
-   "secteur": "batiment",
-   "type": "entreprise",
-   "activite": "Cabinet d'architecture",
-   "adresse": "25 rue Émile Vandamme, 59350",
-   "commune": "Saint-André-lez-Lille",
-   "description": "",
-   "tel": "03 66 72 41 44",
-   "email": "",
-   "site": "",
-   "visible": false
   },
   {
    "id": "lot1-067",
