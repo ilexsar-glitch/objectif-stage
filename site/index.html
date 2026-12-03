@@ -39,7 +39,7 @@ body.locked{overflow:hidden}
 .top-inner{max-width:1100px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 24px 14px}
 .brand-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;margin:0;font-size:27px;font-weight:800;color:var(--g900);letter-spacing:-.01em}
-.brand-ico{display:inline-block;font-size:28px;line-height:1;animation:vise 2.4s ease-out .3s 1 both}
+.brand-ico{display:inline-flex;line-height:1;animation:vise 2.4s ease-out .3s 1 both}
 @keyframes vise{0%{transform:scale(.4) rotate(-90deg);opacity:0}55%{transform:scale(1.15) rotate(8deg);opacity:1}75%{transform:scale(.95) rotate(-3deg)}100%{transform:none}}
 .counter{display:inline-flex;align-items:baseline;gap:8px;background:var(--g100);color:var(--g900);border-radius:999px;padding:7px 16px;white-space:nowrap}
 .counter b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
@@ -255,7 +255,7 @@ body.phone{-webkit-user-select:text;user-select:text}
 <header class="top">
   <div class="top-inner">
     <div class="brand-row">
-      <h1 class="brand"><span class="brand-ico" aria-hidden="true">🎯</span>Objectif Stage</h1>
+      <h1 class="brand"><span class="brand-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="40" height="40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#14432C"/><stop offset="1" stop-color="#2E8B57"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#lg)"/><path d="M100 432 C 120 340, 330 380, 316 300 S 213 280, 213 240" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-dasharray="2 46"/><circle cx="100" cy="432" r="26" fill="#fff"/><rect x="206" y="62" width="14" height="178" rx="7" fill="#fff"/><path d="M220 66 h216 l-46 62 l46 62 h-216 z" fill="#E9B44C"/><circle cx="300" cy="128" r="46" fill="none" stroke="#14432C" stroke-width="13"/><circle cx="300" cy="128" r="21" fill="none" stroke="#14432C" stroke-width="12"/><circle cx="300" cy="128" r="6" fill="#14432C"/></svg></span>Objectif Stage</h1>
       <div class="counter" id="counter" hidden><b id="statNum">0</b><span id="statLbl">structures à contacter</span></div>
       <button class="home-btn" id="homeBtn" hidden><span aria-hidden="true">🏠</span>Accueil</button>
     </div>
