@@ -48,6 +48,10 @@ body.locked{overflow:hidden}
 @keyframes bump{40%{transform:scale(1.08)}100%{transform:none}}
 .home-btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:999px;background:var(--g100);color:var(--g900);font-weight:700;font-size:16px}
 .home-btn:active{transform:scale(.96)}
+.top-right{display:flex;align-items:center;gap:10px}
+.snd-btn{width:46px;height:46px;border-radius:50%;background:var(--g100);font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center}
+.snd-btn.off{opacity:.55}
+.snd-btn:active{transform:scale(.92)}
 
 /* Écrans */
 .view{flex:1;width:100%;animation:fondu .25s ease both}
@@ -270,7 +274,10 @@ body.phone{-webkit-user-select:text;user-select:text}
     <div class="brand-row">
       <h1 class="brand"><span class="brand-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="40" height="40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#14432C"/><stop offset="1" stop-color="#2E8B57"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#lg)"/><path d="M100 432 C 120 340, 330 380, 316 300 S 213 280, 213 240" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-dasharray="2 46"/><circle cx="100" cy="432" r="26" fill="#fff"/><rect x="206" y="62" width="14" height="178" rx="7" fill="#fff"/><path d="M220 66 h216 l-46 62 l46 62 h-216 z" fill="#E9B44C"/><circle cx="300" cy="128" r="46" fill="none" stroke="#14432C" stroke-width="13"/><circle cx="300" cy="128" r="21" fill="none" stroke="#14432C" stroke-width="12"/><circle cx="300" cy="128" r="6" fill="#14432C"/></svg></span>Objectif Stage</h1>
       <div class="counter" id="counter" hidden><b id="statNum">0</b><span id="statLbl">structures à contacter</span></div>
-      <button class="home-btn" id="homeBtn" hidden><span aria-hidden="true">🏠</span>Accueil</button>
+      <div class="top-right">
+        <button class="snd-btn" id="sndBtn" aria-label="Couper le son">🔊</button>
+        <button class="home-btn" id="homeBtn" hidden><span aria-hidden="true">🏠</span>Accueil</button>
+      </div>
     </div>
     <div id="annuaireTools" hidden>
       <div class="search-box">
@@ -2711,19 +2718,68 @@ function toast(msg){
   clearTimeout(toastTimer); toastTimer=setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); },2600);
 }
 
+/* ---------- Bruitages ----------
+   Sons fabriqués par le navigateur (Web Audio), sans fichier et sans internet.
+   Un bouton dans l'en-tête coupe ou remet le son ; ce choix est gardé sur la tablette. */
+var SFX=(function(){
+  var ctx=null, master=null, on=lsGet('objectifStage.son')!=='off';
+  function ac(){
+    if(!on) return null;
+    if(!ctx){ var C=window.AudioContext||window.webkitAudioContext; if(!C) return null; try{ ctx=new C(); master=ctx.createGain(); master.gain.value=0.45; master.connect(ctx.destination); }catch(e){ ctx=null; return null; } }
+    if(ctx.state==='suspended'){ try{ ctx.resume(); }catch(e){} }
+    return ctx;
+  }
+  function tone(f,start,dur,type,vol,to){
+    var c=ac(); if(!c) return; var t=c.currentTime+start, o=c.createOscillator(), g=c.createGain();
+    o.type=type||'sine'; o.frequency.setValueAtTime(f,t); if(to) o.frequency.exponentialRampToValueAtTime(to,t+dur);
+    g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(vol||0.2,t+0.012); g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t+dur+0.03);
+  }
+  function souffle(start,dur,f1,f2,vol){
+    var c=ac(); if(!c) return; var t=c.currentTime+start, n=Math.floor(c.sampleRate*dur), buf=c.createBuffer(1,n,c.sampleRate), d=buf.getChannelData(0);
+    for(var i=0;i<n;i++) d[i]=Math.random()*2-1;
+    var s=c.createBufferSource(), f=c.createBiquadFilter(), g=c.createGain(); s.buffer=buf; f.type='bandpass'; f.Q.value=1.2;
+    f.frequency.setValueAtTime(f1,t); f.frequency.exponentialRampToValueAtTime(f2,t+dur);
+    g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(vol||0.25,t+dur*0.4); g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    s.connect(f); f.connect(g); g.connect(master); s.start(t); s.stop(t+dur+0.02);
+  }
+  var SONS={
+    tap:    function(){ tone(660,0,.07,'square',.06); tone(990,.06,.09,'square',.05); },
+    untap:  function(){ tone(700,0,.1,'sine',.15,420); },
+    tick:   function(){ tone(1400,0,.04,'triangle',.08); },
+    pop:    function(){ tone(420,0,.09,'sine',.3,980); },
+    pop2:   function(){ tone(900,0,.08,'sine',.18,380); },
+    star:   function(){ [1047,1319,1568,2093].forEach(function(f,i){ tone(f,i*.055,.18,'triangle',.12); }); },
+    unstar: function(){ tone(520,0,.22,'sine',.22,170); },
+    bonk:   function(){ tone(160,0,.18,'square',.12,90); tone(120,.12,.22,'sine',.2,70); },
+    whoosh: function(){ souffle(0,.32,400,3200,.22); },
+    coucou: function(){ tone(520,0,.12,'sine',.22,820); tone(780,.14,.16,'sine',.22,1240); },
+    fanfare:function(){ [523,659,784].forEach(function(f,i){ tone(f,i*.11,.14,'square',.07); tone(f,i*.11,.14,'triangle',.12); }); tone(1047,.33,.5,'triangle',.18); tone(1047,.33,.5,'square',.05); },
+    tada:   function(){ [784,1047,1319,1568].forEach(function(f,i){ tone(f,i*.07,.16,'triangle',.14); }); [523,659,784,1047].forEach(function(f){ tone(f,.32,.7,'triangle',.08); }); souffle(.3,.5,2000,6000,.08); }
+  };
+  return {
+    play:function(n){ try{ if(on && SONS[n]) SONS[n](); }catch(e){} },
+    isOn:function(){ return on; },
+    toggle:function(){ on=!on; lsSet('objectifStage.son',on?'on':'off'); if(on) SFX.play('tick'); return on; }
+  };
+})();
+var VIEW_SFX={level:'whoosh',sectors:'whoosh',select:'whoosh',annuaire:'whoosh',recap:'fanfare',end:'tada',home:'coucou'};
+
 /* ---------- Navigation ---------- */
 function go(view, noHistory){
   if(view==='sectors' && !S.level) view='level';
   if(view==='sectors' && isAnim()) view='level';
   if(view==='select' && !S.sectors.length) view=S.level?'sectors':'level';
   if((view==='recap'||view==='end') && !S.picked.length) view='home';
+  var changed=(S.view!==view);
   S.view=view;
   if(!noHistory){ try{ history.pushState({v:view},''); }catch(e){} }
   closeDetail(true);
   render();
   window.scrollTo(0,0);
+  if(changed && !go.silent) SFX.play(VIEW_SFX[view]);
 }
-function goHome(){ clearTimeout(endTimer); S=fresh(); $('q').value=''; go('home'); }
+function goHome(silent){ clearTimeout(endTimer); S=fresh(); $('q').value=''; go.silent=!!silent; go('home'); go.silent=false; }
 window.addEventListener('popstate',function(e){
   if(S.view==='liste') return;
   var v=(e.state && e.state.v) || 'home';
@@ -2755,8 +2811,8 @@ function pathBar(cur){
   });
   return h+'</nav>';
 }
-function stepTop(cur,back,text){
-  return '<div class="wrap">'+pathBar(cur)+(back?'<button class="back" data-go="'+back+'">← Retour</button>':'')+guide(text)+'</div>';
+function stepTop(cur,back,text,pose){
+  return '<div class="wrap">'+pathBar(cur)+(back?'<button class="back" data-go="'+back+'">← Retour</button>':'')+guide(text,false,pose)+'</div>';
 }
 function reasonTile(l,i){
   return '<button class="tile'+(S.level===l.id?' on':'')+'" data-level="'+l.id+'" style="animation-delay:'+(i*35)+'ms"><span class="emo" style="--cbg:'+(l.anim?'#FBE5D6':'#E3EFE6')+'">'+l.emoji+'</span><span><span class="tile-t">'+esc(l.label)+'</span><span class="tile-s">'+esc(l.sub)+'</span></span><span class="tick">✓</span></button>';
@@ -2790,7 +2846,7 @@ function render(soft){
   else if(v==='level'){
     var groups=[['🏫 Pour l\'école ou les études',function(l){ return l.grp==='ecole'; }],['🎈 Pour l\'animation',function(l){ return l.grp==='anim'; }],['🙋 Autre situation',function(l){ return l.grp==='autre'; }]];
     var k=0;
-    h='<section class="view">'+stepTop(1,null,'<b>Première étape :</b> dis-moi pourquoi tu cherches une structure. Touche la case qui te correspond.')+
+    h='<section class="view">'+stepTop(1,null,'<b>Première étape :</b> dis-moi pourquoi tu cherches une structure. Touche la case qui te correspond.','question')+
       '<div class="wrap"><h2 class="step-title">Ta situation</h2>'+groups.map(function(g){
         return '<p class="grp-t">'+g[0]+'</p><div class="tiles">'+LEVELS.filter(g[1]).map(function(l){ return reasonTile(l,k++); }).join('')+'</div>';
       }).join('')+'<div style="height:30px"></div></div></section>';
@@ -2798,7 +2854,7 @@ function render(soft){
 
   else if(v==='sectors'){
     var counts={}; data.forEach(function(s){ var c=sectorOf(s.secteur).id; counts[c]=(counts[c]||0)+1; });
-    h='<section class="view">'+stepTop(2,'level','<b>Deuxième étape :</b> quels métiers t\'intéressent ? Tu peux choisir plusieurs domaines, puis touche le bouton vert en bas.')+
+    h='<section class="view">'+stepTop(2,'level','<b>Deuxième étape :</b> quels métiers t\'intéressent ? Tu peux choisir plusieurs domaines, puis touche le bouton vert en bas.','choix')+
       '<div class="wrap"><h2 class="step-title">Tes domaines</h2><div class="tiles">'+
       SECTORS.filter(function(sec){ return counts[sec.id] && sec.id!=='animation'; }).map(function(sec,i){
         return '<button class="tile'+(S.sectors.indexOf(sec.id)!==-1?' on':'')+'" data-sec="'+sec.id+'" style="'+colorVars(sec)+';animation-delay:'+(i*35)+'ms"><span class="emo">'+sec.emoji+'</span><span><span class="tile-t">'+esc(sec.label)+'</span><span class="tile-s">'+plural(counts[sec.id],'structure','structures')+'</span></span><span class="tick">✓</span></button>';
@@ -2813,14 +2869,14 @@ function render(soft){
     if(!inSec.length){
       h='<section class="view">'+stepTop(3,back,isAnim()?
           '<b>Je n\'ai pas encore de structures d\'animation dans l\'annuaire.</b> Passe me voir au Point Information Jeunesse : je connais les accueils de loisirs du secteur et je t\'aide à les contacter.':
-          '<b>Aucune structure pour ces domaines pour l\'instant.</b> Reviens en arrière pour en choisir d\'autres, ou passe me voir au Point Information Jeunesse.')+
+          '<b>Aucune structure pour ces domaines pour l\'instant.</b> Reviens en arrière pour en choisir d\'autres, ou passe me voir au Point Information Jeunesse.','desole')+
         '<div class="wrap"><div class="actions"><button class="cta light" data-go="'+back+'">← Retour</button><button class="cta" data-home>🏠 Accueil</button></div></div></section>';
     } else {
       var communes={}; inSec.forEach(function(s){ if(s.commune) communes[s.commune]=(communes[s.commune]||0)+1; });
       var cList=Object.keys(communes).sort(function(a,b){ return a.localeCompare(b,'fr'); });
       if(S.commune && !communes[S.commune]) S.commune=null;
       var list=inSec.filter(function(s){ return !S.commune || s.commune===S.commune; });
-      h='<section class="view">'+stepTop(3,back,'<b>Troisième étape :</b> choisis les structures que tu veux contacter. Touche l\'étoile ☆ pour en ajouter une à ta fiche (8 au maximum). Touche le nom pour en savoir plus.')+
+      h='<section class="view">'+stepTop(3,back,'<b>Troisième étape :</b> choisis les structures que tu veux contacter. Touche l\'étoile ☆ pour en ajouter une à ta fiche (8 au maximum). Touche le nom pour en savoir plus.','cherche')+
         '<div class="wrap"><h2 class="step-title">Tes structures</h2>'+(cList.length>1?'<div class="chips" id="communeChips"><button class="chip'+(S.commune?'':' on')+'" data-commune="">Toutes les villes</button>'+
           cList.map(function(c){ return '<button class="chip'+(S.commune===c?' on':'')+'" data-commune="'+esc(c)+'">'+esc(c)+'</button>'; }).join('')+'</div>':'')+
         '<div class="results"><p class="count">'+plural(list.length,'structure','structures')+'</p><div class="grid">'+
@@ -2833,7 +2889,7 @@ function render(soft){
   else if(v==='recap'){
     var lvl=levelOf(S.level);
     var tips=(TIPS_LEVEL[S.level]||[]).concat(TIPS_ALL);
-    h='<section class="view">'+stepTop(4,'select','<b>Ta fiche contact est prête !</b> Scanne le QR code avec ton téléphone pour l\'emporter, ou prends l\'écran en photo.')+
+    h='<section class="view">'+stepTop(4,'select','<b>Ta fiche contact est prête !</b> Scanne le QR code avec ton téléphone pour l\'emporter, ou prends l\'écran en photo.','telephone')+
       '<div class="wrap"><h2 class="step-title">Ta fiche contact</h2><p class="step-sub">'+(lvl?esc(lvl.label)+' · ':'')+today()+' · '+plural(S.picked.length,'structure','structures')+'</p>'+
       '<div class="recap-grid"><div class="panel list">'+
       S.picked.map(byId).filter(Boolean).map(function(s,i){
@@ -2857,7 +2913,7 @@ function render(soft){
       '<div class="meet">Besoin d\'aide pour préparer ton appel, ton CV ou ta lettre de motivation ? Passe me voir au Point Information Jeunesse.</div>'+
       '<button class="cta" data-home>🏠 Retour à l\'accueil</button><small id="endCount">Retour automatique dans '+END_RETURN+' s</small></div></section>';
     var left=END_RETURN;
-    (function tick(){ endTimer=setTimeout(function(){ left--; var el=$('endCount'); if(left<=0){ goHome(); return; } if(el) el.textContent='Retour automatique dans '+left+' s'; tick(); },1000); })();
+    (function tick(){ endTimer=setTimeout(function(){ left--; var el=$('endCount'); if(left<=0){ goHome(true); return; } if(el) el.textContent='Retour automatique dans '+left+' s'; tick(); },1000); })();
   }
 
   else if(v==='annuaire'){
@@ -2973,10 +3029,10 @@ function closeDetail(){ $('detailOv').classList.remove('show'); document.body.cl
 
 function togglePick(id){
   var i=S.picked.indexOf(id);
-  if(i!==-1){ S.picked.splice(i,1); }
+  if(i!==-1){ S.picked.splice(i,1); SFX.play('unstar'); }
   else {
-    if(S.picked.length>=MAX_PICK){ toast('Ta fiche est pleine ('+MAX_PICK+' structures). Retire une structure pour en ajouter une autre.'); return; }
-    S.picked.push(id);
+    if(S.picked.length>=MAX_PICK){ SFX.play('bonk'); toast('Ta fiche est pleine ('+MAX_PICK+' structures). Retire une structure pour en ajouter une autre.'); return; }
+    S.picked.push(id); SFX.play('star');
   }
   updatePickUI();
 }
@@ -3037,18 +3093,21 @@ document.addEventListener('click',function(e){
   var b=t.closest('[data-home]'); if(b){ goHome(); return; }
   b=t.closest('[data-pick]'); if(b){ var id=b.getAttribute('data-pick'); togglePick(id); if(b.hasAttribute('data-close-after')) closeDetail(); return; }
   b=t.closest('[data-go]'); if(b && !b.disabled){ go(b.getAttribute('data-go')); return; }
-  b=t.closest('[data-level]'); if(b){ var wasAnim=isAnim(); S.level=b.getAttribute('data-level'); each('[data-level]',function(x){ x.classList.toggle('on',x===b); });
+  b=t.closest('[data-level]'); if(b){ SFX.play('tap'); var wasAnim=isAnim(); S.level=b.getAttribute('data-level'); each('[data-level]',function(x){ x.classList.toggle('on',x===b); });
     if(isAnim()){ S.sectors=['animation']; S.commune=null; setTimeout(function(){ go('select'); },260); }
     else { if(wasAnim){ S.sectors=[]; S.commune=null; } setTimeout(function(){ go('sectors'); },260); }
     return; }
-  b=t.closest('[data-sec]'); if(b){ var k=b.getAttribute('data-sec'), j=S.sectors.indexOf(k); if(j===-1) S.sectors.push(k); else S.sectors.splice(j,1); b.classList.toggle('on',j===-1); updateSectorsBar(); return; }
-  b=t.closest('[data-commune]'); if(b){ var cx=$('communeChips')?$('communeChips').scrollLeft:0, y=window.scrollY; S.commune=b.getAttribute('data-commune')||null; render(true); if($('communeChips')) $('communeChips').scrollLeft=cx; window.scrollTo(0,y); return; }
+  b=t.closest('[data-sec]'); if(b){ var k=b.getAttribute('data-sec'), j=S.sectors.indexOf(k); if(j===-1) S.sectors.push(k); else S.sectors.splice(j,1); b.classList.toggle('on',j===-1); SFX.play(j===-1?'tap':'untap'); updateSectorsBar(); return; }
+  b=t.closest('[data-commune]'); if(b){ SFX.play('tick'); var cx=$('communeChips')?$('communeChips').scrollLeft:0, y=window.scrollY; S.commune=b.getAttribute('data-commune')||null; render(true); if($('communeChips')) $('communeChips').scrollLeft=cx; window.scrollTo(0,y); return; }
   b=t.closest('[data-sector]'); if(b){ var sid=b.getAttribute('data-sector')||null; S.sector=(S.sector===sid)?null:sid; $('app').classList.add('still'); renderAnnuaire(); return; }
   b=t.closest('[data-reset]'); if(b){ S.q=''; S.sector=null; $('q').value=''; $('app').classList.add('still'); renderAnnuaire(); return; }
-  b=t.closest('[data-close]'); if(b){ closeDetail(); return; }
-  b=t.closest('[data-id]'); if(b){ openDetail(b.getAttribute('data-id')); return; }
+  b=t.closest('[data-close]'); if(b){ SFX.play('pop2'); closeDetail(); return; }
+  b=t.closest('[data-id]'); if(b){ SFX.play('pop'); openDetail(b.getAttribute('data-id')); return; }
 });
-$('homeBtn').addEventListener('click',goHome);
+$('homeBtn').addEventListener('click',function(){ goHome(); });
+function sndUI(){ var b=$('sndBtn'), on=SFX.isOn(); b.textContent=on?'🔊':'🔇'; b.classList.toggle('off',!on); b.setAttribute('aria-label',on?'Couper le son':'Remettre le son'); }
+$('sndBtn').addEventListener('click',function(){ SFX.toggle(); sndUI(); });
+sndUI();
 $('q').addEventListener('input',function(e){ S.q=e.target.value; $('app').classList.add('still'); renderAnnuaire(); });
 $('qClear').addEventListener('click',function(){ S.q=''; $('q').value=''; $('app').classList.add('still'); renderAnnuaire(); });
 $('detailOv').addEventListener('click',function(e){ if(e.target===this) closeDetail(); });
@@ -3056,7 +3115,7 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeDetai
 document.addEventListener('contextmenu',function(e){ if(S.view!=='liste' && !e.target.closest('input')) e.preventDefault(); });
 ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ document.addEventListener(ev,function(){ lastAct=Date.now(); },{passive:true,capture:true}); });
 /* Tablette partagée : après 3 minutes sans activité, tout s'efface et on revient à l'accueil */
-setInterval(function(){ if(S.view!=='liste' && Date.now()-lastAct>IDLE && (S.view!=='home' || $('detailOv').classList.contains('show'))) goHome(); },15000);
+setInterval(function(){ if(S.view!=='liste' && Date.now()-lastAct>IDLE && (S.view!=='home' || $('detailOv').classList.contains('show'))) goHome(true); },15000);
 
 /* Chargement : copie enregistrée d'abord, puis version en ligne si internet */
 function refresh(){

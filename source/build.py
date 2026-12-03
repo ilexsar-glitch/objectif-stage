@@ -33,17 +33,19 @@ def logo(name, fmt, h=200):
     return 'data:%s;base64,%s' % (mime, base64.b64encode(buf.getvalue()).decode())
 
 html = open(os.path.join(SRC, 'template.html'), encoding='utf-8').read()
-# Avatar : avatar.png (pose de base), et poses facultatives avatar-coucou.png, avatar-bravo.png
+# Avatar : avatar.png (pose de base) et poses facultatives avatar-<pose>.png
+# (coucou, question, choix, cherche, telephone, bravo, desole)
 avatars = {}
-for pose, nom in (('default', 'avatar'), ('coucou', 'avatar-coucou'), ('bravo', 'avatar-bravo')):
-    for ext, fmt in (('.png', 'PNG'), ('.jpg', 'JPEG')):
-        f = os.path.join(SRC, 'logos', nom + ext)
-        if os.path.exists(f):
-            img = Image.open(f).convert('RGBA' if fmt == 'PNG' else 'RGB')
-            img.thumbnail((320, 320))
-            buf = io.BytesIO(); img.save(buf, fmt, optimize=True)
-            avatars[pose] = 'data:image/' + fmt.lower() + ';base64,' + base64.b64encode(buf.getvalue()).decode()
-            break
+for f in sorted(os.listdir(os.path.join(SRC, 'logos'))):
+    base, ext = os.path.splitext(f)
+    if not (base == 'avatar' or base.startswith('avatar-')) or ext.lower() not in ('.png', '.jpg', '.jpeg'):
+        continue
+    pose = 'default' if base == 'avatar' else base[len('avatar-'):]
+    fmt = 'PNG' if ext.lower() == '.png' else 'JPEG'
+    img = Image.open(os.path.join(SRC, 'logos', f)).convert('RGBA' if fmt == 'PNG' else 'RGB')
+    img.thumbnail((320, 320))
+    buf = io.BytesIO(); img.save(buf, fmt, optimize=True)
+    avatars[pose] = 'data:image/' + fmt.lower() + ';base64,' + base64.b64encode(buf.getvalue()).decode()
 html = (html.replace('{{AVATARS}}', json.dumps(avatars))
             .replace('{{QR_LIB}}', open(os.path.join(SRC, 'vendor', 'qrcode.js'), encoding='utf-8').read())
             .replace('{{LOGO_VILLE}}', logo('ville.png', 'PNG'))
