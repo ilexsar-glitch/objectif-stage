@@ -20,12 +20,19 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.essai2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # GitHub échoue parfois à retrouver l'archive juste après l'envoi : on réessaie une fois après une pause.
       - id: deploiement
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploiement.outcome == 'failure'
+        run: sleep 45
+      - id: essai2
+        if: steps.deploiement.outcome == 'failure'
         uses: actions/deploy-pages@v4
