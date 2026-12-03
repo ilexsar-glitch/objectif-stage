@@ -9,27 +9,42 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, SITE, DATA = os.path.join(ROOT, 'source'), os.path.join(ROOT, 'site'), os.path.join(ROOT, 'data')
 
-def logo(name, fmt):
-    im = Image.open(os.path.join(SRC, 'logos', name)).convert('RGB')
-    w, h = im.size
-    im = im.resize((int(w * 120 / h), 120), Image.LANCZOS)
+def logo(name, fmt, h=200):
+    """Logo recadré au plus près (marges transparentes ou blanches retirées), fond transparent conservé."""
+    im = Image.open(os.path.join(SRC, 'logos', name))
+    if fmt == 'PNG':
+        im = im.convert('RGBA')
+        box = im.getchannel('A').point(lambda a: 255 if a > 8 else 0).getbbox()
+    else:
+        im = im.convert('RGB')
+        w, hh = im.size
+        im = im.crop((4, 4, w - 4, hh - 4))          # retire le liseré gris du label
+        from PIL import ImageOps
+        box = ImageOps.invert(im.convert('L')).point(lambda v: 255 if v > 12 else 0).getbbox()
+    if box:
+        im = im.crop(box)
+    w, hh = im.size
+    im = im.resize((int(w * h / hh), h), Image.LANCZOS)
     buf = io.BytesIO()
     if fmt == 'JPEG':
-        im.save(buf, 'JPEG', quality=88, optimize=True); mime = 'image/jpeg'
+        im.save(buf, 'JPEG', quality=90, optimize=True); mime = 'image/jpeg'
     else:
         im.save(buf, 'PNG', optimize=True); mime = 'image/png'
     return 'data:%s;base64,%s' % (mime, base64.b64encode(buf.getvalue()).decode())
 
 html = open(os.path.join(SRC, 'template.html'), encoding='utf-8').read()
-av = ''
-for nom, fmt in (('avatar.png', 'PNG'), ('avatar.jpg', 'JPEG')):
-    if os.path.exists(os.path.join(SRC, 'logos', nom)):
-        img = Image.open(os.path.join(SRC, 'logos', nom)).convert('RGBA' if fmt == 'PNG' else 'RGB')
-        img.thumbnail((320, 320))
-        buf = io.BytesIO(); img.save(buf, fmt, optimize=True)
-        av = 'data:image/' + fmt.lower() + ';base64,' + base64.b64encode(buf.getvalue()).decode()
-        break
-html = (html.replace('{{AVATAR}}', av)
+# Avatar : avatar.png (pose de base), et poses facultatives avatar-coucou.png, avatar-bravo.png
+avatars = {}
+for pose, nom in (('default', 'avatar'), ('coucou', 'avatar-coucou'), ('bravo', 'avatar-bravo')):
+    for ext, fmt in (('.png', 'PNG'), ('.jpg', 'JPEG')):
+        f = os.path.join(SRC, 'logos', nom + ext)
+        if os.path.exists(f):
+            img = Image.open(f).convert('RGBA' if fmt == 'PNG' else 'RGB')
+            img.thumbnail((320, 320))
+            buf = io.BytesIO(); img.save(buf, fmt, optimize=True)
+            avatars[pose] = 'data:image/' + fmt.lower() + ';base64,' + base64.b64encode(buf.getvalue()).decode()
+            break
+html = (html.replace('{{AVATARS}}', json.dumps(avatars))
             .replace('{{QR_LIB}}', open(os.path.join(SRC, 'vendor', 'qrcode.js'), encoding='utf-8').read())
             .replace('{{LOGO_VILLE}}', logo('ville.png', 'PNG'))
             .replace('{{LOGO_PJ}}', logo('point-jeunes.png', 'PNG'))
