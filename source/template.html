@@ -492,7 +492,8 @@ window.addEventListener('popstate',function(e){
 });
 
 /* ---------- Avatar et chemin ---------- */
-/* pose : 'coucou' à l'accueil, 'bravo' à la fin. Sans image dédiée, un emoji animé accompagne l'avatar. */
+/* poses : coucou (accueil), question (étape 1), choix (étape 2), cherche ou animation (étape 3), telephone (fiche), bravo (fin), desole (aucune structure).
+   pose : 'coucou' à l'accueil, 'bravo' à la fin. Sans image dédiée, un emoji animé accompagne l'avatar. */
 var POSE_EMOJI = {coucou:'👋', bravo:'🎉'};
 function avatarHtml(big,pose){
   var img = (pose && AVATARS[pose]) || AVATAR;
@@ -579,7 +580,7 @@ function render(soft){
       var cList=Object.keys(communes).sort(function(a,b){ return a.localeCompare(b,'fr'); });
       if(S.commune && !communes[S.commune]) S.commune=null;
       var list=inSec.filter(function(s){ return !S.commune || s.commune===S.commune; });
-      h='<section class="view">'+stepTop(3,back,'<b>Troisième étape :</b> choisis les structures que tu veux contacter. Touche l\'étoile ☆ pour en ajouter une à ta fiche (8 au maximum). Touche le nom pour en savoir plus.','cherche')+
+      h='<section class="view">'+stepTop(3,back,'<b>Troisième étape :</b> choisis les structures que tu veux contacter. Touche l\'étoile ☆ pour en ajouter une à ta fiche (8 au maximum). Touche le nom pour en savoir plus.',isAnim()?'animation':'cherche')+
         '<div class="wrap"><h2 class="step-title">Tes structures</h2>'+(cList.length>1?'<div class="chips" id="communeChips"><button class="chip'+(S.commune?'':' on')+'" data-commune="">Toutes les villes</button>'+
           cList.map(function(c){ return '<button class="chip'+(S.commune===c?' on':'')+'" data-commune="'+esc(c)+'">'+esc(c)+'</button>'; }).join('')+'</div>':'')+
         '<div class="results"><p class="count">'+plural(list.length,'structure','structures')+'</p><div class="grid">'+
