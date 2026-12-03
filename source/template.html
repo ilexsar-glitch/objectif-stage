@@ -202,6 +202,11 @@ body.phone{-webkit-user-select:text;user-select:text}
 .pose-bravo{animation:bravo .9s cubic-bezier(.3,1.6,.5,1) .4s both}
 @keyframes bravo{0%{transform:scale(0) rotate(-40deg)}100%{transform:none}}
 .bubble{animation:arrive .4s ease .15s both}
+/* Personnage détouré (images avatar-*.png sans fond) : pas de rond, plus grand */
+.avatar.sticker{width:104px;height:104px;background:none;border:none;box-shadow:none;border-radius:0;margin:-10px -4px -6px -8px}
+.avatar.sticker img{border-radius:0;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(20,67,44,.18))}
+.guide-row.big .avatar.sticker{width:180px;height:180px;margin:-16px -8px -10px -14px}
+@media (max-width:600px){.avatar.sticker{width:84px;height:84px}.guide-row.big .avatar.sticker{width:130px;height:130px}}
 .bubble{position:relative;flex:1;background:#fff;border:1.5px solid var(--border);border-radius:20px 20px 20px 6px;padding:14px 18px;font-size:17px;line-height:1.5;color:var(--ink);box-shadow:0 4px 16px rgba(20,67,44,.06)}
 .guide-row.big .bubble{font-size:20px;padding:18px 22px}
 .bubble b{color:var(--g900)}
@@ -498,7 +503,7 @@ var POSE_EMOJI = {coucou:'👋', bravo:'🎉'};
 function avatarHtml(big,pose){
   var img = (pose && AVATARS[pose]) || AVATAR;
   var extra = (pose && !AVATARS[pose] && POSE_EMOJI[pose]) ? '<span class="pose pose-'+pose+'">'+POSE_EMOJI[pose]+'</span>' : '';
-  return '<div class="avatar'+(big?' big':'')+'" aria-hidden="true">'+(img?'<img src="'+img+'" alt="">':'<span class="smile">🙂</span>')+extra+'</div>';
+  return '<div class="avatar'+(big?' big':'')+(img?' sticker':'')+'" aria-hidden="true">'+(img?'<img src="'+img+'" alt="">':'<span class="smile">🙂</span>')+extra+'</div>';
 }
 function guide(text,big,pose){
   return '<div class="guide-row'+(big?' big':'')+'">'+avatarHtml(big,pose)+'<div class="bubble">'+text+'</div></div>';
