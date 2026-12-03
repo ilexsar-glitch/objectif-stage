@@ -25,7 +25,7 @@ av = ''
 for nom, fmt in (('avatar.png', 'PNG'), ('avatar.jpg', 'JPEG')):
     if os.path.exists(os.path.join(SRC, 'logos', nom)):
         img = Image.open(os.path.join(SRC, 'logos', nom)).convert('RGBA' if fmt == 'PNG' else 'RGB')
-        img.thumbnail((240, 240))
+        img.thumbnail((320, 320))
         buf = io.BytesIO(); img.save(buf, fmt, optimize=True)
         av = 'data:image/' + fmt.lower() + ';base64,' + base64.b64encode(buf.getvalue()).decode()
         break
