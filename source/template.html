@@ -57,10 +57,7 @@ body.locked{overflow:hidden}
 @keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 
 /* Accueil */
-.home{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px 48px}
-.home-emo{font-size:84px;line-height:1;display:block;margin-bottom:14px;animation:vise 2.4s ease-out .2s 1 both}
-.home h2{margin:0 0 10px;font-size:34px;line-height:1.15;color:var(--g900);letter-spacing:-.01em}
-.home p.lead{margin:0 auto 34px;max-width:520px;font-size:18px;line-height:1.5;color:var(--ink-soft)}
+.home{padding:0}
 .choices{display:grid;grid-template-columns:1fr;gap:16px;width:100%;max-width:640px}
 @media (min-width:760px){.choices{grid-template-columns:1fr 1fr}}
 .choice{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;padding:24px;border-radius:var(--r-l);background:#fff;border:1.5px solid var(--border);min-height:170px;transition:transform .15s,box-shadow .15s;animation:arrive .45s ease both}
@@ -164,7 +161,7 @@ body.locked{overflow:hidden}
 .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start;padding:6px 0 90px}
 
 /* Fin */
-.end{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 24px}
+.end{padding:0 0 48px}
 .end-emo{font-size:90px;line-height:1;margin-bottom:12px;animation:pop .6s ease both}
 .end h2{margin:0 0 10px;font-size:32px;color:var(--g900)}
 .end p{margin:0 auto 12px;max-width:560px;font-size:18px;line-height:1.5;color:var(--ink-soft)}
@@ -179,6 +176,48 @@ body.phone{-webkit-user-select:text;user-select:text}
 .footer{max-width:1100px;width:100%;margin:0 auto;padding:18px 110px calc(28px + env(safe-area-inset-bottom)) 24px;display:flex;justify-content:flex-end;align-items:center;gap:18px;border-top:1px solid var(--border)}
 .footer img{height:30px;width:auto;display:block;opacity:.85}
 .footer img.ij{height:38px}
+
+
+/* Avatar qui guide le jeune */
+.guide-row{display:flex;align-items:flex-end;gap:14px;margin:16px 0 6px;animation:arrive .4s ease both}
+.avatar{flex:none;width:72px;height:72px;border-radius:50%;background:var(--g100);border:3px solid #fff;box-shadow:0 4px 14px rgba(20,67,44,.18);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.avatar span{font-size:40px;line-height:1}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.guide-row.big .avatar{width:120px;height:120px}
+.guide-row.big .avatar span{font-size:66px}
+.bubble{position:relative;flex:1;background:#fff;border:1.5px solid var(--border);border-radius:20px 20px 20px 6px;padding:14px 18px;font-size:17px;line-height:1.5;color:var(--ink);box-shadow:0 4px 16px rgba(20,67,44,.06)}
+.guide-row.big .bubble{font-size:20px;padding:18px 22px}
+.bubble b{color:var(--g900)}
+
+/* Le chemin en 4 étapes */
+.path{display:flex;align-items:flex-start;padding:18px 0 4px}
+.station{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px;width:86px;text-align:center}
+.station .dot{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;background:#fff;border:2.5px solid var(--border);color:var(--muted);transition:background .3s,border-color .3s}
+.station .lbl{font-size:13px;font-weight:700;color:var(--muted);line-height:1.2}
+.station.done .dot{background:var(--g700);border-color:var(--g700);color:#fff}
+.station.done .lbl{color:var(--g700)}
+.station.now .dot{background:var(--accent);border-color:var(--accent);color:#3A2A05;box-shadow:0 0 0 6px rgba(233,180,76,.25);animation:pulse 2s ease infinite}
+.station.now .lbl{color:var(--ink)}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(233,180,76,.12)}}
+.path-line{flex:1;height:4px;margin-top:18px;border-radius:2px;background-image:linear-gradient(90deg,var(--border) 50%,transparent 50%);background-size:12px 4px}
+.path-line.on{background:var(--g700)}
+.step-title{margin:14px 0 2px;font-size:26px;color:var(--ink)}
+.step-sub{margin:0;font-size:15.5px;color:var(--ink-soft)}
+.grp-t{margin:20px 0 -6px;font-size:15px;font-weight:800;color:var(--g700);text-transform:uppercase;letter-spacing:.04em}
+
+/* Accueil */
+.home .wrap{max-width:760px;padding-top:26px;padding-bottom:40px}
+.home .choices{max-width:none}
+.ask{margin:26px 0 16px;font-size:26px;color:var(--g900);text-align:center}
+.explain{margin-top:22px;background:#fff;border:1.5px dashed #C9D8CC;border-radius:var(--r-l);padding:18px 20px}
+.explain-t{margin:0 0 6px;font-weight:800;font-size:17px;color:var(--g900)}
+.explain p{margin:0;font-size:16px;line-height:1.5;color:var(--ink-soft)}
+.mini-path{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:14px;font-size:14px;font-weight:700;color:var(--g900)}
+.mini-path span{display:inline-flex;align-items:center;gap:6px;background:var(--g100);border-radius:999px;padding:6px 12px 6px 6px}
+.mini-path b{width:22px;height:22px;border-radius:50%;background:var(--g700);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.mini-path i{font-style:normal;color:var(--muted)}
+.end .wrap{max-width:760px;text-align:left}
+.end .meet{text-align:left;max-width:none;margin:16px 0 22px}
 
 /* Fiche détaillée */
 .overlay{position:fixed;inset:0;z-index:50;background:rgba(10,28,18,.45);display:none;align-items:flex-end;justify-content:center;animation:fade .2s ease}
@@ -252,6 +291,7 @@ body.phone{-webkit-user-select:text;user-select:text}
    La tablette en garde une copie pour fonctionner sans internet.
    Rien de ce que le jeune choisit n'est enregistré : tout s'efface au retour à l'accueil. */
 var DATA_URL = 'structures.json';
+var AVATAR = '{{AVATAR}}';   /* image de l'avatar, ajoutée au moment de la construction si elle existe */
 var CACHE_KEY = 'objectifStage.annuaire.v2';
 var OLD_KEYS = ['objectifStage.structures.v1','objectifStage.code','objectifStage.derniereSauvegarde','objectifStage.lotsImportes','objectifStage.fichesSupprimees'];
 var IDLE = 3*60*1000, END_RETURN = 60, MAX_PICK = 8;
@@ -266,17 +306,22 @@ var SECTORS = [
   {id:'beaute',      emoji:'💇', label:'Coiffure et esthétique',             color:'#AF5FA0'},
   {id:'numerique',   emoji:'💻', label:'Numérique et communication',         color:'#5B2C6F'},
   {id:'bureau',      emoji:'🏛️', label:'Bureau et services publics',         color:'#34495E'},
+  {id:'animation',   emoji:'🎈', label:'Animation et accueils de loisirs',   color:'#D35400'},
   {id:'loisirs',     emoji:'⚽', label:'Sport, culture et loisirs',          color:'#239B56'},
   {id:'nature',      emoji:'🌱', label:'Nature, animaux et environnement',   color:'#1E8449'},
   {id:'industrie',   emoji:'🚚', label:'Industrie, transport et logistique', color:'#616A6B'}
 ];
+/* Raisons d'utilisation. anim:true = parcours Animation (pas de choix de domaine) */
 var LEVELS = [
-  {id:'3e',    emoji:'🎒', label:'3e',                           sub:'Stage d\'observation'},
-  {id:'2nde',  emoji:'📘', label:'Seconde',                      sub:'Stage de seconde'},
-  {id:'pro',   emoji:'🔨', label:'CAP ou bac pro',               sub:'Période en entreprise (PFMP)'},
-  {id:'sup',   emoji:'🎓', label:'BTS ou études supérieures',    sub:'Stage de formation'},
-  {id:'hors',  emoji:'💼', label:'Je ne suis plus scolarisé(e)', sub:'Découvrir un métier'},
-  {id:'autre', emoji:'✨', label:'Autre situation',              sub:'Je cherche quand même'}
+  {id:'3e',    grp:'ecole', emoji:'🎒', label:'Je suis en 3e',                    sub:'Stage d\'observation'},
+  {id:'2nde',  grp:'ecole', emoji:'📘', label:'Je suis en seconde',               sub:'Stage de seconde'},
+  {id:'pro',   grp:'ecole', emoji:'🔨', label:'Je suis en CAP ou bac pro',        sub:'Période en entreprise (PFMP)'},
+  {id:'sup',   grp:'ecole', emoji:'🎓', label:'Je suis en BTS ou en études sup',  sub:'Stage de formation'},
+  {id:'bafa',  grp:'anim',  emoji:'🎈', label:'Je cherche mon stage pratique BAFA', sub:'Après ma formation générale', anim:true},
+  {id:'bafd',  grp:'anim',  emoji:'🔑', label:'Je cherche mon stage pratique BAFD', sub:'Stage en fonction de direction', anim:true},
+  {id:'anim',  grp:'anim',  emoji:'⭐', label:'J\'ai mon diplôme d\'animation',    sub:'BAFA, BPJEPS... je cherche une structure', anim:true},
+  {id:'hors',  grp:'autre', emoji:'💼', label:'Je ne suis plus scolarisé(e)',     sub:'Je veux découvrir un métier'},
+  {id:'autre', grp:'autre', emoji:'✨', label:'Autre situation',                  sub:'Je cherche quand même'}
 ];
 var TIPS_LEVEL = {
   '3e':   ['Ton stage d\'observation dure en général une semaine. Ton collège te donne une convention : la structure doit la signer avant le début du stage.', 'Tu as moins de 16 ans : pas de stage dans un bar ou un café.'],
@@ -284,6 +329,9 @@ var TIPS_LEVEL = {
   'pro':  ['Donne tes dates exactes de PFMP et explique ce que ta formation attend de toi. La convention vient de ton lycée.'],
   'sup':  ['Précise la durée, les dates et les missions attendues par ta formation. La convention vient de ton établissement.'],
   'hors': ['Même sans être à l\'école, tu peux découvrir un métier en entreprise : ça s\'appelle une PMSMP, et ça se met en place avec la Mission locale ou France Travail. Viens m\'en parler.'],
+  'bafa': ['Ton stage pratique BAFA se fait dans un accueil collectif de mineurs déclaré : accueil de loisirs, séjour de vacances, colo. Il dure au moins 14 jours.', 'Dis à la structure où tu en es dans ta formation et à quelles dates tu es disponible.'],
+  'bafd': ['Ton stage pratique BAFD se fait en fonction de direction, dans un accueil collectif de mineurs déclaré. Vérifie la durée demandée auprès de ton organisme de formation.'],
+  'anim': ['Pour les vacances, les structures recrutent souvent leurs animateurs en contrat d\'engagement éducatif (CEE).', 'Envoie ton CV en précisant tes diplômes (BAFA, PSC1...) et tes disponibilités.'],
   'autre':[]
 };
 var TIPS_ALL = ['Prépare en deux phrases qui tu es, ce que tu fais et pourquoi ce domaine t\'intéresse.', 'Appelle, écris ou passe sur place, et reste poli même si la réponse est non. Un refus fait partie de la recherche : passe à la structure suivante.'];
@@ -299,7 +347,7 @@ var lastAct = Date.now(), endTimer = null, toastTimer = null, loadFailed = false
 function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
 function nl(v){ return esc(v).replace(/\n/g,'<br>'); }
 function norm(v){ return String(v||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim(); }
-function sectorOf(id){ for(var i=0;i<SECTORS.length;i++){ if(SECTORS[i].id===id) return SECTORS[i]; } return SECTORS[8]; }
+function sectorOf(id){ var f=null; for(var i=0;i<SECTORS.length;i++){ if(SECTORS[i].id===id) return SECTORS[i]; if(SECTORS[i].id==='bureau') f=SECTORS[i]; } return f; }
 function levelOf(id){ for(var i=0;i<LEVELS.length;i++){ if(LEVELS[i].id===id) return LEVELS[i]; } return null; }
 function byId(id){ for(var i=0;i<data.length;i++){ if(data[i].id===id) return data[i]; } return null; }
 function colorVars(sec){ return '--c:'+sec.color+';--cbg:'+sec.color+'22'; }
@@ -355,6 +403,7 @@ function toast(msg){
 /* ---------- Navigation ---------- */
 function go(view, noHistory){
   if(view==='sectors' && !S.level) view='level';
+  if(view==='sectors' && isAnim()) view='level';
   if(view==='select' && !S.sectors.length) view=S.level?'sectors':'level';
   if((view==='recap'||view==='end') && !S.picked.length) view='home';
   S.view=view;
@@ -372,74 +421,105 @@ window.addEventListener('popstate',function(e){
   go(v,true);
 });
 
-function stepHead(n, title, sub, back){
-  var dots=''; for(var i=1;i<=3;i++) dots+='<i class="'+(i<=n?'on':'')+'"></i>';
-  return '<div class="wrap">'+(back?'<button class="back" data-go="'+back+'">← Retour</button>':'')+
-    '<div class="step-head"><span class="step-n">Étape '+n+' sur 3</span><span class="dots" aria-hidden="true">'+dots+'</span>'+
-    '<h2>'+title+'</h2>'+(sub?'<p>'+sub+'</p>':'')+'</div></div>';
+/* ---------- Avatar et chemin ---------- */
+function avatarHtml(big){
+  return '<div class="avatar'+(big?' big':'')+'" aria-hidden="true">'+(AVATAR?'<img src="'+AVATAR+'" alt="">':'<span>🙂</span>')+'</div>';
+}
+function guide(text,big){
+  return '<div class="guide-row'+(big?' big':'')+'">'+avatarHtml(big)+'<div class="bubble">'+text+'</div></div>';
+}
+function isAnim(){ var r=levelOf(S.level); return !!(r && r.anim); }
+var STATIONS=['Ta situation','Tes domaines','Tes structures','Ta fiche contact'];
+function pathBar(cur){
+  var h='<nav class="path" aria-label="Ton parcours">';
+  STATIONS.forEach(function(lbl,i){
+    var n=i+1, st=n<cur?'done':(n===cur?'now':'next');
+    if(n===2 && isAnim()) lbl='Animation';
+    h+=(i?'<span class="path-line'+(n<=cur?' on':'')+'"></span>':'')+
+      '<span class="station '+st+'"><span class="dot">'+(st==='done'?'✓':n)+'</span><span class="lbl">'+lbl+'</span></span>';
+  });
+  return h+'</nav>';
+}
+function stepTop(cur,back,text){
+  return '<div class="wrap">'+pathBar(cur)+(back?'<button class="back" data-go="'+back+'">← Retour</button>':'')+guide(text)+'</div>';
+}
+function reasonTile(l,i){
+  return '<button class="tile'+(S.level===l.id?' on':'')+'" data-level="'+l.id+'" style="animation-delay:'+(i*35)+'ms"><span class="emo" style="--cbg:'+(l.anim?'#FBE5D6':'#E3EFE6')+'">'+l.emoji+'</span><span><span class="tile-t">'+esc(l.label)+'</span><span class="tile-s">'+esc(l.sub)+'</span></span><span class="tick">✓</span></button>';
 }
 
 function render(soft){
   var v=S.view, app=$('app');
   app.classList.toggle('still',!!soft);
-  $('counter').hidden = !(v==='home'||v==='annuaire') || !data.length;
+  $('counter').hidden = !(v==='annuaire') || !data.length;
   $('homeBtn').hidden = (v==='home'||v==='liste');
   $('annuaireTools').hidden = (v!=='annuaire');
   $('footer').hidden = !(v==='home'||v==='annuaire'||v==='liste');
-  if(v==='home'||v==='annuaire') animateCounter(data.length);
+  if(v==='annuaire') animateCounter(data.length);
   clearTimeout(endTimer);
   var h='';
 
   if(v==='home'){
-    h='<section class="view home">'+
-      '<span class="home-emo" aria-hidden="true">🎯</span>'+
-      '<h2>Trouve où faire ton stage</h2>'+
-      '<p class="lead">'+(data.length?plural(data.length,'structure','structures')+' près de chez toi, dans plein de domaines différents.':'L\'annuaire se remplit petit à petit.')+'</p>'+
+    h='<section class="view home"><div class="wrap">'+
+      guide('<b>Salut, bienvenue sur Objectif Stage !</b> Je vais t\'aider à trouver une structure où faire ton stage, près de chez toi.',true)+
+      '<h2 class="ask">Qu\'est-ce que tu veux faire ?</h2>'+
       '<div class="choices">'+
-        '<button class="choice main" data-go="level"><span class="choice-emo">🚀</span><span class="choice-t">Je cherche mon stage</span><span class="choice-s">Je choisis mes domaines et je repars avec ma liste.</span></button>'+
-        '<button class="choice" data-go="annuaire"><span class="choice-emo">📖</span><span class="choice-t">Je consulte l\'annuaire</span><span class="choice-s">Je parcours toutes les structures.</span></button>'+
+        '<button class="choice main" data-go="level"><span class="choice-emo">📋</span><span class="choice-t">Je repars avec ma fiche contact</span><span class="choice-s">Je réponds à quelques questions, je choisis des structures, et je garde leurs coordonnées sur mon téléphone.</span></button>'+
+        '<button class="choice" data-go="annuaire"><span class="choice-emo">📖</span><span class="choice-t">Je consulte simplement l\'annuaire</span><span class="choice-s">Je regarde toutes les structures ('+data.length+'), sans rien garder.</span></button>'+
+      '</div>'+
+      '<div class="explain"><p class="explain-t">💡 C\'est quoi, une fiche contact ?</p>'+
+      '<p>C\'est la liste des structures que tu as choisies, avec leur adresse, leur téléphone et leur e-mail. À la fin, tu la récupères sur ton téléphone grâce à un QR code, ou tu prends l\'écran en photo. Ensuite, c\'est toi qui les contactes.</p>'+
+      '<div class="mini-path">'+STATIONS.map(function(s,i){ return '<span><b>'+(i+1)+'</b>'+s+'</span>'; }).join('<i>→</i>')+'</div></div>'+
       '</div></section>';
   }
 
   else if(v==='level'){
-    h='<section class="view">'+stepHead(1,'Tu es en...','Choisis ta situation.',null)+'<div class="wrap"><div class="tiles">'+
-      LEVELS.map(function(l,i){
-        return '<button class="tile'+(S.level===l.id?' on':'')+'" data-level="'+l.id+'" style="animation-delay:'+(i*40)+'ms"><span class="emo" style="--cbg:#E3EFE6">'+l.emoji+'</span><span><span class="tile-t">'+esc(l.label)+'</span><span class="tile-s">'+esc(l.sub)+'</span></span><span class="tick">✓</span></button>';
-      }).join('')+'</div></div></section>';
+    var groups=[['🏫 Pour l\'école ou les études',function(l){ return l.grp==='ecole'; }],['🎈 Pour l\'animation',function(l){ return l.grp==='anim'; }],['🙋 Autre situation',function(l){ return l.grp==='autre'; }]];
+    var k=0;
+    h='<section class="view">'+stepTop(1,null,'<b>Première étape :</b> dis-moi pourquoi tu cherches une structure. Touche la case qui te correspond.')+
+      '<div class="wrap"><h2 class="step-title">Ta situation</h2>'+groups.map(function(g){
+        return '<p class="grp-t">'+g[0]+'</p><div class="tiles">'+LEVELS.filter(g[1]).map(function(l){ return reasonTile(l,k++); }).join('')+'</div>';
+      }).join('')+'<div style="height:30px"></div></div></section>';
   }
 
   else if(v==='sectors'){
-    var counts={}; data.forEach(function(s){ var k=sectorOf(s.secteur).id; counts[k]=(counts[k]||0)+1; });
-    var total=data.filter(function(s){ return S.sectors.indexOf(sectorOf(s.secteur).id)!==-1; }).length;
-    h='<section class="view">'+stepHead(2,'Qu\'est-ce qui t\'intéresse ?','Choisis un ou plusieurs domaines.','level')+'<div class="wrap"><div class="tiles">'+
-      SECTORS.filter(function(sec){ return counts[sec.id]; }).map(function(sec,i){
+    var counts={}; data.forEach(function(s){ var c=sectorOf(s.secteur).id; counts[c]=(counts[c]||0)+1; });
+    h='<section class="view">'+stepTop(2,'level','<b>Deuxième étape :</b> quels métiers t\'intéressent ? Tu peux choisir plusieurs domaines, puis touche le bouton vert en bas.')+
+      '<div class="wrap"><h2 class="step-title">Tes domaines</h2><div class="tiles">'+
+      SECTORS.filter(function(sec){ return counts[sec.id] && sec.id!=='animation'; }).map(function(sec,i){
         return '<button class="tile'+(S.sectors.indexOf(sec.id)!==-1?' on':'')+'" data-sec="'+sec.id+'" style="'+colorVars(sec)+';animation-delay:'+(i*35)+'ms"><span class="emo">'+sec.emoji+'</span><span><span class="tile-t">'+esc(sec.label)+'</span><span class="tile-s">'+plural(counts[sec.id],'structure','structures')+'</span></span><span class="tick">✓</span></button>';
       }).join('')+'</div></div>'+
       '<div class="bar"><div class="bar-in"><span class="bar-info">'+(S.sectors.length?plural(S.sectors.length,'domaine choisi','domaines choisis'):'Aucun domaine choisi')+'</span>'+
-      '<button class="cta" data-go="select"'+(S.sectors.length?'':' disabled')+'>Voir les structures ('+total+') →</button></div></div></section>';
+      '<button class="cta" data-go="select"'+(S.sectors.length?'':' disabled')+'>Voir les structures ('+sectorsTotal()+') →</button></div></div></section>';
   }
 
   else if(v==='select'){
     var inSec=data.filter(function(s){ return S.sectors.indexOf(sectorOf(s.secteur).id)!==-1; });
-    var communes={}; inSec.forEach(function(s){ if(s.commune) communes[s.commune]=(communes[s.commune]||0)+1; });
-    var cList=Object.keys(communes).sort(function(a,b){ return a.localeCompare(b,'fr'); });
-    if(S.commune && !communes[S.commune]) S.commune=null;
-    var list=inSec.filter(function(s){ return !S.commune || s.commune===S.commune; });
-    h='<section class="view">'+stepHead(3,'Choisis les structures à contacter','Touche ☆ pour ajouter une structure à ta liste ('+MAX_PICK+' au maximum). Touche une fiche pour la voir en détail.','sectors')+
-      '<div class="wrap">'+(cList.length>1?'<div class="chips" id="communeChips"><button class="chip'+(S.commune?'':' on')+'" data-commune="">Toutes les villes</button>'+
-        cList.map(function(c){ return '<button class="chip'+(S.commune===c?' on':'')+'" data-commune="'+esc(c)+'">'+esc(c)+'</button>'; }).join('')+'</div>':'')+
-      '<div class="results"><p class="count">'+plural(list.length,'structure','structures')+'</p><div class="grid">'+
-      list.map(function(s,i){ return cardHtml(s,i,true); }).join('')+'</div></div></div>'+
-      '<div class="bar"><div class="bar-in"><span class="bar-info">⭐ <b>'+S.picked.length+'</b> / '+MAX_PICK+' dans ta liste</span>'+
-      '<button class="cta" data-go="recap"'+(S.picked.length?'':' disabled')+'>Voir ma liste →</button></div></div></section>';
+    var back=isAnim()?'level':'sectors';
+    if(!inSec.length){
+      h='<section class="view">'+stepTop(3,back,isAnim()?
+          '<b>Je n\'ai pas encore de structures d\'animation dans l\'annuaire.</b> Passe me voir au Point Information Jeunesse : je connais les accueils de loisirs du secteur et je t\'aide à les contacter.':
+          '<b>Aucune structure pour ces domaines pour l\'instant.</b> Reviens en arrière pour en choisir d\'autres, ou passe me voir au Point Information Jeunesse.')+
+        '<div class="wrap"><div class="actions"><button class="cta light" data-go="'+back+'">← Retour</button><button class="cta" data-home>🏠 Accueil</button></div></div></section>';
+    } else {
+      var communes={}; inSec.forEach(function(s){ if(s.commune) communes[s.commune]=(communes[s.commune]||0)+1; });
+      var cList=Object.keys(communes).sort(function(a,b){ return a.localeCompare(b,'fr'); });
+      if(S.commune && !communes[S.commune]) S.commune=null;
+      var list=inSec.filter(function(s){ return !S.commune || s.commune===S.commune; });
+      h='<section class="view">'+stepTop(3,back,'<b>Troisième étape :</b> choisis les structures que tu veux contacter. Touche l\'étoile ☆ pour en ajouter une à ta fiche (8 au maximum). Touche le nom pour en savoir plus.')+
+        '<div class="wrap"><h2 class="step-title">Tes structures</h2>'+(cList.length>1?'<div class="chips" id="communeChips"><button class="chip'+(S.commune?'':' on')+'" data-commune="">Toutes les villes</button>'+
+          cList.map(function(c){ return '<button class="chip'+(S.commune===c?' on':'')+'" data-commune="'+esc(c)+'">'+esc(c)+'</button>'; }).join('')+'</div>':'')+
+        '<div class="results"><p class="count">'+plural(list.length,'structure','structures')+'</p><div class="grid">'+
+        list.map(function(s,i){ return cardHtml(s,i,true); }).join('')+'</div></div></div>'+
+        '<div class="bar"><div class="bar-in"><span class="bar-info">⭐ <b>'+S.picked.length+'</b> / '+MAX_PICK+' dans ta fiche</span>'+
+        '<button class="cta" data-go="recap"'+(S.picked.length?'':' disabled')+'>Voir ma fiche contact →</button></div></div></section>';
+    }
   }
 
   else if(v==='recap'){
     var lvl=levelOf(S.level);
     var tips=(TIPS_LEVEL[S.level]||[]).concat(TIPS_ALL);
-    h='<section class="view"><div class="wrap">'+
-      '<button class="back" data-go="select">← Modifier ma liste</button>'+
-      '<div class="step-head"><span class="step-n">C\'est prêt</span><h2>Ta liste de stage</h2><p>'+(lvl?esc(lvl.label)+' · ':'')+today()+' · '+plural(S.picked.length,'structure','structures')+'</p></div>'+
+    h='<section class="view">'+stepTop(4,'select','<b>Ta fiche contact est prête !</b> Scanne le QR code avec ton téléphone pour l\'emporter, ou prends l\'écran en photo.')+
+      '<div class="wrap"><h2 class="step-title">Ta fiche contact</h2><p class="step-sub">'+(lvl?esc(lvl.label)+' · ':'')+today()+' · '+plural(S.picked.length,'structure','structures')+'</p>'+
       '<div class="recap-grid"><div class="panel list">'+
       S.picked.map(byId).filter(Boolean).map(function(s,i){
         var sec=sectorOf(s.secteur);
@@ -451,17 +531,16 @@ function render(soft){
           (!s.tel&&!s.email?'<div class="rc-line">Pas de coordonnées : passe directement sur place.</div>':'')+
           '</div></div>';
       }).join('')+'</div>'+
-      '<div class="panel qr-panel"><canvas id="qr" width="320" height="320" aria-label="QR code de ta liste"></canvas><div><p class="qr-t">📱 Emporte ta liste sur ton téléphone</p>'+
-      '<p>Scanne ce code avec l\'appareil photo de ton téléphone : ta liste s\'ouvre, avec les numéros à toucher pour appeler.</p><p>Il faut un peu de réseau sur ton téléphone. Sinon, prends cet écran en photo 📷</p></div></div>'+
+      '<div class="panel qr-panel"><canvas id="qr" width="320" height="320" aria-label="QR code de ta fiche contact"></canvas><div><p class="qr-t">📱 Emporte ta fiche sur ton téléphone</p>'+
+      '<p>Ouvre l\'appareil photo de ton téléphone et vise ce code : ta fiche s\'ouvre, avec les numéros à toucher pour appeler.</p><p>Il faut un peu de réseau sur ton téléphone. Sinon, prends cet écran en photo 📷</p></div></div>'+
       '<div class="tips"><p class="tips-t">Pour bien te lancer</p>'+tips.map(function(t){ return '<p>'+esc(t)+'</p>'; }).join('')+'</div>'+
-      '</div><div class="actions"><button class="cta light" data-go="select">← Modifier</button><button class="cta" data-go="end">J\'ai terminé ✓</button></div></div></section>';
+      '</div><div class="actions"><button class="cta light" data-go="select">← Modifier ma fiche</button><button class="cta" data-go="end">J\'ai terminé ✓</button></div></div></section>';
   }
 
   else if(v==='end'){
-    h='<section class="view end"><span class="end-emo" aria-hidden="true">🎉</span><h2>Bravo, ta liste est prête !</h2>'+
-      '<p>Maintenant, à toi de jouer : contacte les structures une par une, et note leurs réponses.</p>'+
+    h='<section class="view end"><div class="wrap">'+pathBar(5)+guide('<b>Bravo, c\'est terminé !</b> Maintenant, à toi de jouer : contacte les structures une par une, et note leurs réponses.',true)+
       '<div class="meet">Besoin d\'aide pour préparer ton appel, ton CV ou ta lettre de motivation ? Passe me voir au Point Information Jeunesse.</div>'+
-      '<button class="cta" data-home>🏠 Retour à l\'accueil</button><small id="endCount">Retour automatique dans '+END_RETURN+' s</small></section>';
+      '<button class="cta" data-home>🏠 Retour à l\'accueil</button><small id="endCount">Retour automatique dans '+END_RETURN+' s</small></div></section>';
     var left=END_RETURN;
     (function tick(){ endTimer=setTimeout(function(){ left--; var el=$('endCount'); if(left<=0){ goHome(); return; } if(el) el.textContent='Retour automatique dans '+left+' s'; tick(); },1000); })();
   }
@@ -480,10 +559,10 @@ function render(soft){
 /* ---------- Liste ouverte sur le téléphone du jeune (après scan du QR code) ---------- */
 function listeHtml(){
   var lvl=levelOf(S.level);
-  var head='<div class="step-head"><span class="step-n">Objectif Stage · Point Jeunes</span><h2>Ta liste de stage</h2>'+(lvl?'<p>'+esc(lvl.label)+'</p>':'')+'</div>';
+  var head='<div class="step-head"><span class="step-n">Objectif Stage · Point Jeunes</span><h2>Ta fiche contact</h2>'+(lvl?'<p>'+esc(lvl.label)+'</p>':'')+'</div>';
   if(!data.length){
     return '<section class="view"><div class="wrap">'+head+'<div class="panel" style="margin:18px 0 40px"><p class="rc-line">'+
-      (loadFailed?'Ta liste n\'a pas pu se charger. Vérifie que ton téléphone a du réseau, puis recharge la page.':'Chargement de ta liste...')+'</p></div></div></section>';
+      (loadFailed?'Ta fiche n\'a pas pu se charger. Vérifie que ton téléphone a du réseau, puis recharge la page.':'Chargement de ta fiche...')+'</p></div></div></section>';
   }
   var items=S.linkIds.map(byId).filter(Boolean), missing=S.linkIds.length-items.length;
   var tips=(TIPS_LEVEL[S.level]||[]).concat(TIPS_ALL);
@@ -499,12 +578,12 @@ function listeHtml(){
         (a?'<div class="rc-line">'+esc(a)+'</div>':'')+(s.email?'<div class="rc-line">'+esc(s.email)+'</div>':'')+
         '<div>'+l+'</div>'+(!s.tel&&!s.email?'<div class="rc-line">Pas de coordonnées : passe directement sur place.</div>':'')+
         '</div></div>';
-    }).join(''):'<p class="rc-line">Les structures de cette liste ne sont plus dans l\'annuaire. Repasse au Point Information Jeunesse pour en choisir d\'autres.</p>')+
-    (missing>0&&items.length?'<p class="note">'+plural(missing,'structure de ta liste n\'est','structures de ta liste ne sont')+' plus dans l\'annuaire.</p>':'')+
+    }).join(''):'<p class="rc-line">Les structures de cette fiche ne sont plus dans l\'annuaire. Repasse au Point Information Jeunesse pour en choisir d\'autres.</p>')+
+    (missing>0&&items.length?'<p class="note">'+plural(missing,'structure de ta fiche n\'est','structures de ta fiche ne sont')+' plus dans l\'annuaire.</p>':'')+
     '</div>'+
     '<div class="tips" style="margin-top:18px"><p class="tips-t">Pour bien te lancer</p>'+tips.map(function(t){ return '<p>'+esc(t)+'</p>'; }).join('')+'</div>'+
     '<div class="end" style="padding:24px 0 90px"><div class="meet" style="margin:0 auto 10px">Une question, un doute ? Passe me voir au Point Information Jeunesse.</div>'+
-    '<p class="note">📌 Pour retrouver ta liste plus tard, ajoute cette page à tes favoris ou fais une capture d\'écran.</p></div>'+
+    '<p class="note">📌 Pour retrouver ta fiche plus tard, ajoute cette page à tes favoris ou fais une capture d\'écran.</p></div>'+
     '</div></section>';
 }
 
@@ -516,7 +595,7 @@ function cardHtml(s,i,withPick){
   if(!withPick) return '<button class="card" data-id="'+esc(s.id)+'" style="'+colorVars(sec)+';animation-delay:'+delay+'ms">'+body+'</button>';
   return '<div class="card'+(on?' picked':'')+'" style="'+colorVars(sec)+';animation-delay:'+delay+'ms">'+
     '<button class="card-main" data-id="'+esc(s.id)+'">'+body+'</button>'+
-    '<button class="pick'+(on?' on':'')+'" data-pick="'+esc(s.id)+'" aria-label="'+(on?'Retirer de ma liste':'Ajouter à ma liste')+'">'+(on?'⭐':'☆')+'</button></div>';
+    '<button class="pick'+(on?' on':'')+'" data-pick="'+esc(s.id)+'" aria-label="'+(on?'Retirer de ma fiche':'Ajouter à ma fiche')+'">'+(on?'⭐':'☆')+'</button></div>';
 }
 
 /* ---------- Annuaire ---------- */
@@ -566,8 +645,8 @@ function openDetail(id){
   if(s.site) c+='<div class="contact-line"><span>🌐</span><span>'+esc(s.site)+'</span></div>';
   h+='<div class="d-block"><p class="d-lbl">Pour la contacter</p>'+(c||'<p class="d-val">Pas de coordonnées notées : tu peux passer directement sur place.</p>')+'</div>';
   if(S.view==='select'){
-    h+=isPicked(s.id) ? '<button class="cta light" data-pick="'+esc(s.id)+'" data-close-after>✓ Dans ma liste (retirer)</button>'
-                      : '<button class="cta" data-pick="'+esc(s.id)+'" data-close-after>⭐ Ajouter à ma liste</button>';
+    h+=isPicked(s.id) ? '<button class="cta light" data-pick="'+esc(s.id)+'" data-close-after>✓ Dans ma fiche (retirer)</button>'
+                      : '<button class="cta" data-pick="'+esc(s.id)+'" data-close-after>⭐ Ajouter à ma fiche</button>';
   } else {
     h+='<div class="guide"><p class="guide-title">Avant de te lancer</p><p>Prépare en deux phrases qui tu es, ta classe, tes dates de stage et pourquoi ce domaine t\'intéresse.</p><p>Appelle, écris ou passe sur place, et reste poli même si la réponse est non. Un refus fait partie de la recherche : passe à la structure suivante.</p><p>Une question, un doute ? Passe me voir au Point Information Jeunesse.</p></div>';
   }
@@ -581,7 +660,7 @@ function togglePick(id){
   var i=S.picked.indexOf(id);
   if(i!==-1){ S.picked.splice(i,1); }
   else {
-    if(S.picked.length>=MAX_PICK){ toast('Ta liste est pleine ('+MAX_PICK+' structures). Retire une structure pour en ajouter une autre.'); return; }
+    if(S.picked.length>=MAX_PICK){ toast('Ta fiche est pleine ('+MAX_PICK+' structures). Retire une structure pour en ajouter une autre.'); return; }
     S.picked.push(id);
   }
   updatePickUI();
@@ -596,11 +675,11 @@ function updateSectorsBar(){
 function updatePickUI(){
   each('#app [data-pick]',function(x){
     var on=isPicked(x.getAttribute('data-pick'));
-    x.classList.toggle('on',on); x.textContent=on?'⭐':'☆'; x.setAttribute('aria-label',on?'Retirer de ma liste':'Ajouter à ma liste');
+    x.classList.toggle('on',on); x.textContent=on?'⭐':'☆'; x.setAttribute('aria-label',on?'Retirer de ma fiche':'Ajouter à ma fiche');
     if(x.parentNode && x.parentNode.classList) x.parentNode.classList.toggle('picked',on);
   });
   var info=document.querySelector('.bar-info'), cta=document.querySelector('.bar .cta');
-  if(info) info.innerHTML='⭐ <b>'+S.picked.length+'</b> / '+MAX_PICK+' dans ta liste';
+  if(info) info.innerHTML='⭐ <b>'+S.picked.length+'</b> / '+MAX_PICK+' dans ta fiche';
   if(cta) cta.disabled=!S.picked.length;
 }
 
@@ -643,7 +722,10 @@ document.addEventListener('click',function(e){
   var b=t.closest('[data-home]'); if(b){ goHome(); return; }
   b=t.closest('[data-pick]'); if(b){ var id=b.getAttribute('data-pick'); togglePick(id); if(b.hasAttribute('data-close-after')) closeDetail(); return; }
   b=t.closest('[data-go]'); if(b && !b.disabled){ go(b.getAttribute('data-go')); return; }
-  b=t.closest('[data-level]'); if(b){ S.level=b.getAttribute('data-level'); each('[data-level]',function(x){ x.classList.toggle('on',x===b); }); setTimeout(function(){ go('sectors'); },260); return; }
+  b=t.closest('[data-level]'); if(b){ var wasAnim=isAnim(); S.level=b.getAttribute('data-level'); each('[data-level]',function(x){ x.classList.toggle('on',x===b); });
+    if(isAnim()){ S.sectors=['animation']; S.commune=null; setTimeout(function(){ go('select'); },260); }
+    else { if(wasAnim){ S.sectors=[]; S.commune=null; } setTimeout(function(){ go('sectors'); },260); }
+    return; }
   b=t.closest('[data-sec]'); if(b){ var k=b.getAttribute('data-sec'), j=S.sectors.indexOf(k); if(j===-1) S.sectors.push(k); else S.sectors.splice(j,1); b.classList.toggle('on',j===-1); updateSectorsBar(); return; }
   b=t.closest('[data-commune]'); if(b){ var cx=$('communeChips')?$('communeChips').scrollLeft:0, y=window.scrollY; S.commune=b.getAttribute('data-commune')||null; render(true); if($('communeChips')) $('communeChips').scrollLeft=cx; window.scrollTo(0,y); return; }
   b=t.closest('[data-sector]'); if(b){ var sid=b.getAttribute('data-sector')||null; S.sector=(S.sector===sid)?null:sid; $('app').classList.add('still'); renderAnnuaire(); return; }

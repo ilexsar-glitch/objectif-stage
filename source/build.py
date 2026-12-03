@@ -21,7 +21,16 @@ def logo(name, fmt):
     return 'data:%s;base64,%s' % (mime, base64.b64encode(buf.getvalue()).decode())
 
 html = open(os.path.join(SRC, 'template.html'), encoding='utf-8').read()
-html = (html.replace('{{QR_LIB}}', open(os.path.join(SRC, 'vendor', 'qrcode.js'), encoding='utf-8').read())
+av = ''
+for nom, fmt in (('avatar.png', 'PNG'), ('avatar.jpg', 'JPEG')):
+    if os.path.exists(os.path.join(SRC, 'logos', nom)):
+        img = Image.open(os.path.join(SRC, 'logos', nom)).convert('RGBA' if fmt == 'PNG' else 'RGB')
+        img.thumbnail((240, 240))
+        buf = io.BytesIO(); img.save(buf, fmt, optimize=True)
+        av = 'data:image/' + fmt.lower() + ';base64,' + base64.b64encode(buf.getvalue()).decode()
+        break
+html = (html.replace('{{AVATAR}}', av)
+            .replace('{{QR_LIB}}', open(os.path.join(SRC, 'vendor', 'qrcode.js'), encoding='utf-8').read())
             .replace('{{LOGO_VILLE}}', logo('ville.png', 'PNG'))
             .replace('{{LOGO_PJ}}', logo('point-jeunes.png', 'PNG'))
             .replace('{{LOGO_IJ}}', logo('label-ij.jpg', 'JPEG')))
