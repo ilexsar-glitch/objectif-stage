@@ -1,0 +1,5 @@
+{
+  "_aide": "Adresse publique du site. 'domaine' : sous-domaine personnalisé (fichier CNAME), vide tant que la DSI n'a pas fait le réglage. 'url' : adresse complète utilisée dans le QR code si la page est ouverte hors du site.",
+  "domaine": "",
+  "url": "https://ilexsar-glitch.github.io/objectif-stage/"
+}

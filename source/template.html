@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#14432C">
 <meta name="mobile-web-app-capable" content="yes">
@@ -180,6 +182,9 @@ body.phone{-webkit-user-select:text;user-select:text}
 .footer{width:100%;background:#fff;border-top:1px solid var(--border)}
 .footer-in{max-width:1100px;margin:0 auto;padding:22px 24px calc(26px + env(safe-area-inset-bottom));display:flex;justify-content:flex-end;align-items:center;gap:34px}
 .footer img{display:block;width:auto}
+.legal-lk{margin-right:auto;background:none;border:0;padding:8px 0;font:inherit;font-size:13px;color:var(--muted);text-decoration:underline;cursor:pointer}
+.legal p{margin:0 0 12px;line-height:1.5;color:var(--ink-soft)}
+.legal h3{margin:18px 0 6px;font-size:16px;color:var(--ink)}
 .footer img.ville{height:58px}
 .footer img.pj{height:66px}
 .footer img.ij{height:92px}
@@ -298,6 +303,7 @@ body.phone{-webkit-user-select:text;user-select:text}
 <main id="app" style="flex:1;display:flex;flex-direction:column"></main>
 
 <footer class="footer" id="footer"><div class="footer-in">
+  <button class="legal-lk" data-mentions>Mentions légales</button>
   <img src="{{LOGO_VILLE}}" alt="Ville de Saint-André-lez-Lille" class="ville">
   <img src="{{LOGO_PJ}}" alt="Point Jeunes" class="pj">
   <img src="{{LOGO_IJ}}" alt="Label Information Jeunesse" class="ij">
@@ -309,6 +315,7 @@ body.phone{-webkit-user-select:text;user-select:text}
 {{QR_LIB}}
 </script>
 <script>
+if(window.top!==window.self){ document.documentElement.style.display='none'; }
 (function(){
 'use strict';
 
@@ -734,6 +741,19 @@ function openDetail(id){
   $('detailSheet').scrollTop=0;
   $('detailOv').classList.add('show'); document.body.classList.add('locked');
 }
+/* ---------- Mentions légales ---------- */
+function openMentions(){
+  var h='<div class="sheet-head"><button class="x" data-close aria-label="Fermer">✕</button></div><div class="legal"><h2>Mentions légales</h2>'+
+    '<h3>Éditeur</h3><p>Ville de Saint-André-lez-Lille, Service Jeunesse, Point Information Jeunesse.<br>Point Jeunes, 97 rue Sadi Carnot, Saint-André-lez-Lille. Tél. 03&nbsp;28&nbsp;52&nbsp;39&nbsp;92.</p>'+
+    '<h3>Directeur de la publication</h3><p>Le Maire de Saint-André-lez-Lille.</p>'+
+    '<h3>Hébergement</h3><p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>'+
+    '<h3>Vos données</h3><p>Cette application ne demande aucune information personnelle : pas de compte, pas de cookie, pas de mesure d\'audience. La liste de structures choisie et le QR code ne contiennent aucune donnée sur la personne. Sur l\'appareil, seuls le réglage du son et une copie de l\'annuaire sont enregistrés, pour un usage hors ligne.</p>'+
+    '<p>Comme tout hébergeur, GitHub enregistre l\'adresse IP des visiteurs dans ses journaux techniques, pour la sécurité du service.</p>'+
+    '<h3>Les structures de l\'annuaire</h3><p>Les coordonnées affichées sont des coordonnées professionnelles déjà publiées par les structures elles-mêmes ou dans des annuaires publics. Une structure peut demander à tout moment la modification ou le retrait de sa fiche auprès du Point Information Jeunesse, aux coordonnées ci-dessus.</p>'+
+    '</div>';
+  $('detailSheet').innerHTML=h; $('detailSheet').scrollTop=0;
+  $('detailOv').classList.add('show'); document.body.classList.add('locked');
+}
 function closeDetail(){ $('detailOv').classList.remove('show'); document.body.classList.remove('locked'); }
 
 function togglePick(id){
@@ -768,7 +788,7 @@ function updatePickUI(){
    Aucune donnée personnelle. Le téléphone du jeune ouvre la liste sur le site. */
 function listeUrl(){
   var base=location.origin+location.pathname.replace(/index\.html$/,'');
-  if(!/^https?:/.test(base)) base='https://ilexsar-glitch.github.io/objectif-stage/';
+  if(!/^https?:/.test(base)) base={{SITE_URL}};
   return base+'#liste='+S.picked.join('.')+(S.level?'&niveau='+S.level:'');
 }
 /* Version texte de la liste (non utilisée dans le QR, gardée pour un éventuel export) */
@@ -810,6 +830,7 @@ document.addEventListener('click',function(e){
   b=t.closest('[data-commune]'); if(b){ SFX.play('tick'); var cx=$('communeChips')?$('communeChips').scrollLeft:0, y=window.scrollY; S.commune=b.getAttribute('data-commune')||null; render(true); if($('communeChips')) $('communeChips').scrollLeft=cx; window.scrollTo(0,y); return; }
   b=t.closest('[data-sector]'); if(b){ var sid=b.getAttribute('data-sector')||null; S.sector=(S.sector===sid)?null:sid; $('app').classList.add('still'); renderAnnuaire(); return; }
   b=t.closest('[data-reset]'); if(b){ S.q=''; S.sector=null; $('q').value=''; $('app').classList.add('still'); renderAnnuaire(); return; }
+  b=t.closest('[data-mentions]'); if(b){ SFX.play('pop'); openMentions(); return; }
   b=t.closest('[data-close]'); if(b){ SFX.play('pop2'); closeDetail(); return; }
   b=t.closest('[data-id]'); if(b){ SFX.play('pop'); openDetail(b.getAttribute('data-id')); return; }
 });
